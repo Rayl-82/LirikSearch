@@ -1,0 +1,1 @@
+"""LirikSearch - Search Engine Lirik Lagu Indonesia."""

@@ -1,0 +1,8 @@
+removed_doc_id,kept_doc_id,similarity,method,removed_title,kept_title,removed_url,kept_url
+KL-0018,KL-0064,0.997235,cosine_tfidf,Single Teh Hijau,Teh Hijau,https://lirik.kapanlagi.com/artis/tulus/single-teh-hijau/,https://lirik.kapanlagi.com/artis/tulus/teh-hijau/
+KL-0620,KL-0128,0.963683,cosine_tfidf,Ada-Ada Aja,Tim3 Traveller,https://lirik.kapanlagi.com/artis/isyana-sarasvati/ada-ada-aja/,https://lirik.kapanlagi.com/artis/isyana-sarasvati/tim3-traveller/
+KL-0155,KL-0200,0.966071,cosine_tfidf,Menunggu Kamu (Ost Jelita Sejuba),Menunggu Kamu,https://lirik.kapanlagi.com/artis/anji/menunggu-kamu-ost-jelita-sejuba/,https://lirik.kapanlagi.com/artis/anji/menunggu-kamu/
+KL-0121,KL-0257,0.958804,cosine_tfidf,"Sebuah Lagu (From ""ralph Breaks the Internet"" Soundtrack)",Sebuah Lagu,https://lirik.kapanlagi.com/artis/payung-teduh/sebuah-lagu-from-ralph-breaks-the-internet-soundtrack/,https://lirik.kapanlagi.com/artis/payung-teduh/sebuah-lagu/
+KL-0055,KL-0147,0.985441,cosine_tfidf,Saat Terahir,Saat Terakhir,https://lirik.kapanlagi.com/artis/st-12/saat-terahir/,https://lirik.kapanlagi.com/artis/st-12/saat-terakhir/
+KL-0097,KL-0143,0.97371,cosine_tfidf,Baik Burukmu,Baik dan Burukmu,https://lirik.kapanlagi.com/artis/ungu/baik-burukmu/,https://lirik.kapanlagi.com/artis/ungu/baik-dan-burukmu/
+KL-0328,KL-0237,0.990797,cosine_tfidf,Atsl,Aku Tak Sanggup Lagi,https://lirik.kapanlagi.com/artis/st-12/atsl/,https://lirik.kapanlagi.com/artis/st-12/aku-tak-sanggup-lagi/

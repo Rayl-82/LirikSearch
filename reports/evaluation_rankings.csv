@@ -1,0 +1,361 @@
+query_id,query,config,rank,doc_id,title,artist,score,relevance,url
+Q01,cinta yang tulus,bm25_custom,1,KL-0136,Tulus (Ft. Dory Harsa),Nella Kharisma,10.193129,1,https://lirik.kapanlagi.com/artis/nella-kharisma/tulus-ft-dory-harsa/
+Q01,cinta yang tulus,bm25_custom,2,KL-0220,Ratu Cinta,Krisdayanti,6.9444127,1,https://lirik.kapanlagi.com/artis/krisdayanti/ratu-cinta/
+Q01,cinta yang tulus,bm25_custom,3,KL-0250,Mencintaimu,Mahalini,6.48887,1,https://lirik.kapanlagi.com/artis/mahalini/mencintaimu/
+Q01,cinta yang tulus,bm25_custom,4,KL-0564,Mengapa Kita #terlanjur Mencinta,Lyodra,6.48887,0,https://lirik.kapanlagi.com/artis/lyodra/mengapa-kita-terlanjur-mencinta/
+Q01,cinta yang tulus,bm25_custom,5,KL-0588,Cinta,Dewa 19,6.48887,1,https://lirik.kapanlagi.com/artis/dewa-19/lagu-cinta/
+Q01,cinta yang tulus,bm25_custom,6,KL-0636,S.o.s Cinta,Slank,6.48887,0,https://lirik.kapanlagi.com/artis/slank/sos-cinta/
+Q01,cinta yang tulus,bm25_custom,7,KL-0644,Cinta,Geisha,6.48887,0,https://lirik.kapanlagi.com/artis/geisha/lagu-cinta/
+Q01,cinta yang tulus,bm25_custom,8,KL-0665,Menanti Cinta,Krisdayanti,6.48887,1,https://lirik.kapanlagi.com/artis/krisdayanti/menanti-cinta/
+Q01,cinta yang tulus,bm25_custom,9,KL-0294,Andaikan Kau Datang,Andmesh,6.3550076,1,https://lirik.kapanlagi.com/artis/andmesh/andaikan-kau-datang/
+Q01,cinta yang tulus,bm25_custom,10,KL-0110,Bersamamu,Tulus,6.286469,1,https://lirik.kapanlagi.com/artis/tulus/bersamamu/
+Q01,cinta yang tulus,lm_custom,1,KL-0220,Ratu Cinta,Krisdayanti,2.0370874,1,https://lirik.kapanlagi.com/artis/krisdayanti/ratu-cinta/
+Q01,cinta yang tulus,lm_custom,2,KL-0110,Bersamamu,Tulus,1.0784268,1,https://lirik.kapanlagi.com/artis/tulus/bersamamu/
+Q01,cinta yang tulus,lm_custom,3,KL-0294,Andaikan Kau Datang,Andmesh,0.9863513,1,https://lirik.kapanlagi.com/artis/andmesh/andaikan-kau-datang/
+Q01,cinta yang tulus,lm_custom,4,KL-0594,Masih Adakah,Wali Band,0.9566518,0,https://lirik.kapanlagi.com/artis/wali-band/masih-adakah/
+Q01,cinta yang tulus,lm_custom,5,KL-0136,Tulus (Ft. Dory Harsa),Nella Kharisma,0.9137677,1,https://lirik.kapanlagi.com/artis/nella-kharisma/tulus-ft-dory-harsa/
+Q01,cinta yang tulus,lm_custom,6,KL-0562,Janji Kita,Mahalini,0.85281587,1,https://lirik.kapanlagi.com/artis/mahalini/janji-kita/
+Q01,cinta yang tulus,lm_custom,7,KL-0649,Cinta Luar Biasa,Andmesh,0.8365057,1,https://lirik.kapanlagi.com/artis/andmesh/cinta-luar-biasa/
+Q01,cinta yang tulus,lm_custom,8,KL-0205,Kalah Lagi,Tiara Andini,0.8200286,1,https://lirik.kapanlagi.com/artis/tiara-andini/kalah-lagi/
+Q01,cinta yang tulus,lm_custom,9,KL-0419,Jalani Sepenuh Hati,D Masiv,0.7744179,1,https://lirik.kapanlagi.com/artis/d-masiv/jalani-sepenuh-hati/
+Q01,cinta yang tulus,lm_custom,10,KL-0045,Penggantine,Happy Asmara,0.7251103,0,https://lirik.kapanlagi.com/artis/happy-asmara/penggantine/
+Q01,cinta yang tulus,bm25_baseline,1,KL-0150,Cinta yang Hilang,Nidji,11.802624,0,https://lirik.kapanlagi.com/artis/nidji/cinta-yang-hilang/
+Q01,cinta yang tulus,bm25_baseline,2,KL-0136,Tulus (Ft. Dory Harsa),Nella Kharisma,9.587847,1,https://lirik.kapanlagi.com/artis/nella-kharisma/tulus-ft-dory-harsa/
+Q01,cinta yang tulus,bm25_baseline,3,KL-0220,Ratu Cinta,Krisdayanti,8.386022,1,https://lirik.kapanlagi.com/artis/krisdayanti/ratu-cinta/
+Q01,cinta yang tulus,bm25_baseline,4,KL-0043,Yang Tersayang,Via Vallen,7.7962847,0,https://lirik.kapanlagi.com/artis/via-vallen/yang-tersayang/
+Q01,cinta yang tulus,bm25_baseline,5,KL-0588,Cinta,Dewa 19,7.52827,1,https://lirik.kapanlagi.com/artis/dewa-19/lagu-cinta/
+Q01,cinta yang tulus,bm25_baseline,6,KL-0644,Cinta,Geisha,7.52827,0,https://lirik.kapanlagi.com/artis/geisha/lagu-cinta/
+Q01,cinta yang tulus,bm25_baseline,7,KL-0205,Kalah Lagi,Tiara Andini,7.3042736,1,https://lirik.kapanlagi.com/artis/tiara-andini/kalah-lagi/
+Q01,cinta yang tulus,bm25_baseline,8,KL-0017,Orang yang Berbeda,Anji,6.5947714,0,https://lirik.kapanlagi.com/artis/anji/orang-yang-berbeda/
+Q01,cinta yang tulus,bm25_baseline,9,KL-0159,Orang yang Sama,Virgoun,6.5947714,0,https://lirik.kapanlagi.com/artis/virgoun/orang-yang-sama/
+Q01,cinta yang tulus,bm25_baseline,10,KL-0160,Untuk yang Bersamanya,Mahalini,6.5947714,0,https://lirik.kapanlagi.com/artis/mahalini/untuk-yang-bersamanya/
+Q02,rindu kepada ibu,bm25_custom,1,KL-0103,Doa Ibu,Armada,11.2146635,1,https://lirik.kapanlagi.com/artis/armada/doa-ibu/
+Q02,rindu kepada ibu,bm25_custom,2,KL-0471,Hanya Rindu,Andmesh,10.412798,1,https://lirik.kapanlagi.com/artis/andmesh/hanya-rindu/
+Q02,rindu kepada ibu,bm25_custom,3,KL-0098,Bunga Rindu,Slank,8.31477,0,https://lirik.kapanlagi.com/artis/slank/bunga-rindu/
+Q02,rindu kepada ibu,bm25_custom,4,KL-0162,Sampaikan Rindu,Lyodra,8.31477,0,https://lirik.kapanlagi.com/artis/lyodra/sampaikan-rindu/
+Q02,rindu kepada ibu,bm25_custom,5,KL-0209,Cerita Rindu,Fiersa Besari,8.31477,1,https://lirik.kapanlagi.com/artis/fiersa-besari/cerita-rindu/
+Q02,rindu kepada ibu,bm25_custom,6,KL-0234,My Rinduku,Slank,8.31477,0,https://lirik.kapanlagi.com/artis/slank/my-rinduku/
+Q02,rindu kepada ibu,bm25_custom,7,KL-0346,Celengan Rindu,Fiersa Besari,8.31477,0,https://lirik.kapanlagi.com/artis/fiersa-besari/celengan-rindu/
+Q02,rindu kepada ibu,bm25_custom,8,KL-0354,Salam pada Rindu,Kunto Aji,8.31477,0,https://lirik.kapanlagi.com/artis/kunto-aji/salam-pada-rindu/
+Q02,rindu kepada ibu,bm25_custom,9,KL-0576,Aku Rindu,Isyana Sarasvati,8.31477,0,https://lirik.kapanlagi.com/artis/isyana-sarasvati/aku-rindu/
+Q02,rindu kepada ibu,bm25_custom,10,KL-0178,Kandungan,Rhoma Irama,8.1571865,1,https://lirik.kapanlagi.com/artis/rhoma-irama/kandungan/
+Q02,rindu kepada ibu,lm_custom,1,KL-0103,Doa Ibu,Armada,2.0756574,1,https://lirik.kapanlagi.com/artis/armada/doa-ibu/
+Q02,rindu kepada ibu,lm_custom,2,KL-0406,Nglamar (Ft. Kang Herry),Nella Kharisma,1.575216,0,https://lirik.kapanlagi.com/artis/nella-kharisma/nglamar-feat-kang-herry/
+Q02,rindu kepada ibu,lm_custom,3,KL-0044,Dadi Dunga,Nella Kharisma,1.4883711,1,https://lirik.kapanlagi.com/artis/nella-kharisma/dadi-dunga/
+Q02,rindu kepada ibu,lm_custom,4,KL-0164,Semoga Kau Bisa Maafkanku Beribu Kali,Nadhif Basalamah,1.3212931,0,https://lirik.kapanlagi.com/artis/nadhif-basalamah/semoga-kau-bisa-maafkanku-beribu-kali/
+Q02,rindu kepada ibu,lm_custom,5,KL-0459,Status Hamba,Wali Band,1.0924166,0,https://lirik.kapanlagi.com/artis/wali-band/status-hamba/
+Q02,rindu kepada ibu,lm_custom,6,KL-0471,Hanya Rindu,Andmesh,1.0108957,1,https://lirik.kapanlagi.com/artis/andmesh/hanya-rindu/
+Q02,rindu kepada ibu,lm_custom,7,KL-0048,Kangen (Ku Akan Datang),Dewa 19,0.9796437,0,https://lirik.kapanlagi.com/artis/dewa-19/kangen-ku-akan-datang/
+Q02,rindu kepada ibu,lm_custom,8,KL-0178,Kandungan,Rhoma Irama,0.9792812,1,https://lirik.kapanlagi.com/artis/rhoma-irama/kandungan/
+Q02,rindu kepada ibu,lm_custom,9,KL-0362,Milik Orang,Happy Asmara,0.9247368,0,https://lirik.kapanlagi.com/artis/happy-asmara/milik-orang/
+Q02,rindu kepada ibu,lm_custom,10,KL-0646,Cinta Bukan Dusta,Noah,0.8664558,0,https://lirik.kapanlagi.com/artis/noah/cinta-bukan-dusta/
+Q02,rindu kepada ibu,bm25_baseline,1,KL-0103,Doa Ibu,Armada,13.081502,1,https://lirik.kapanlagi.com/artis/armada/doa-ibu/
+Q02,rindu kepada ibu,bm25_baseline,2,KL-0098,Bunga Rindu,Slank,9.619091,0,https://lirik.kapanlagi.com/artis/slank/bunga-rindu/
+Q02,rindu kepada ibu,bm25_baseline,3,KL-0162,Sampaikan Rindu,Lyodra,9.619091,0,https://lirik.kapanlagi.com/artis/lyodra/sampaikan-rindu/
+Q02,rindu kepada ibu,bm25_baseline,4,KL-0209,Cerita Rindu,Fiersa Besari,9.619091,1,https://lirik.kapanlagi.com/artis/fiersa-besari/cerita-rindu/
+Q02,rindu kepada ibu,bm25_baseline,5,KL-0346,Celengan Rindu,Fiersa Besari,9.619091,0,https://lirik.kapanlagi.com/artis/fiersa-besari/celengan-rindu/
+Q02,rindu kepada ibu,bm25_baseline,6,KL-0471,Hanya Rindu,Andmesh,9.619091,1,https://lirik.kapanlagi.com/artis/andmesh/hanya-rindu/
+Q02,rindu kepada ibu,bm25_baseline,7,KL-0576,Aku Rindu,Isyana Sarasvati,9.619091,0,https://lirik.kapanlagi.com/artis/isyana-sarasvati/aku-rindu/
+Q02,rindu kepada ibu,bm25_baseline,8,KL-0178,Kandungan,Rhoma Irama,9.262539,1,https://lirik.kapanlagi.com/artis/rhoma-irama/kandungan/
+Q02,rindu kepada ibu,bm25_baseline,9,KL-0268,Kepadamu Aku Pasrah,Ebiet G Ade,8.806201,0,https://lirik.kapanlagi.com/artis/ebiet-g-ade/kepadamu-aku-pasrah/
+Q02,rindu kepada ibu,bm25_baseline,10,KL-0354,Salam pada Rindu,Kunto Aji,8.136659,0,https://lirik.kapanlagi.com/artis/kunto-aji/salam-pada-rindu/
+Q03,patah hati karena ditinggal kekasih,bm25_custom,1,KL-0283,Rasa yang Tertinggal,St 12,10.53475,0,https://lirik.kapanlagi.com/artis/st-12/rasa-yang-tertinggal/
+Q03,patah hati karena ditinggal kekasih,bm25_custom,2,KL-0404,Kekasihku,Ayu Ting Ting,10.412798,0,https://lirik.kapanlagi.com/artis/ayu-ting-ting/kekasihku/
+Q03,patah hati karena ditinggal kekasih,bm25_custom,3,KL-0113,Saat Kau Telah Mengerti,Virgoun,9.172527,0,https://lirik.kapanlagi.com/artis/virgoun/saat-kau-telah-mengerti/
+Q03,patah hati karena ditinggal kekasih,bm25_custom,4,KL-0358,Pergilah Kasih,Chrisye,8.31477,1,https://lirik.kapanlagi.com/artis/chrisye/pergilah-kasih/
+Q03,patah hati karena ditinggal kekasih,bm25_custom,5,KL-0380,Kekasih Terhebat,Anji,8.31477,0,https://lirik.kapanlagi.com/artis/anji/kekasih-terhebat/
+Q03,patah hati karena ditinggal kekasih,bm25_custom,6,KL-0398,Terima Kasih Dariku.,Isyana Sarasvati,8.31477,0,https://lirik.kapanlagi.com/artis/isyana-sarasvati/terima-kasih-dariku/
+Q03,patah hati karena ditinggal kekasih,bm25_custom,7,KL-0599,Pergilah Kasih,D Masiv,8.31477,1,https://lirik.kapanlagi.com/artis/d-masiv/pergilah-kasih/
+Q03,patah hati karena ditinggal kekasih,bm25_custom,8,KL-0647,Hati-Hati di Jalan,Tulus,8.158663,1,https://lirik.kapanlagi.com/artis/tulus/hati-hati-di-jalan/
+Q03,patah hati karena ditinggal kekasih,bm25_custom,9,KL-0577,Sebening Embun Dihatiku,Rossa,7.918399,0,https://lirik.kapanlagi.com/artis/rossa/sebening-embun-dihatiku/
+Q03,patah hati karena ditinggal kekasih,bm25_custom,10,KL-0295,Selamat(Selamat Tinggal) (Ft. Audy),Virgoun,7.5088873,1,https://lirik.kapanlagi.com/artis/virgoun/selamatselamat-tinggal-feat-audy/
+Q03,patah hati karena ditinggal kekasih,lm_custom,1,KL-0113,Saat Kau Telah Mengerti,Virgoun,2.299914,0,https://lirik.kapanlagi.com/artis/virgoun/saat-kau-telah-mengerti/
+Q03,patah hati karena ditinggal kekasih,lm_custom,2,KL-0515,Interaksi,Tulus,1.8806385,0,https://lirik.kapanlagi.com/artis/tulus/interaksi/
+Q03,patah hati karena ditinggal kekasih,lm_custom,3,KL-0067,Tak Setara,Virgoun,1.8059865,1,https://lirik.kapanlagi.com/artis/virgoun/tak-setara/
+Q03,patah hati karena ditinggal kekasih,lm_custom,4,KL-0116,Teganya Kau,Lyodra,1.2674934,1,https://lirik.kapanlagi.com/artis/lyodra/teganya-kau/
+Q03,patah hati karena ditinggal kekasih,lm_custom,5,KL-0304,Cinta Melulu,Efek Rumah Kaca,1.2371479,0,https://lirik.kapanlagi.com/artis/efek-rumah-kaca/cinta-melulu/
+Q03,patah hati karena ditinggal kekasih,lm_custom,6,KL-0014,Jika Bukan Karenamu,Geisha,1.2176737,0,https://lirik.kapanlagi.com/artis/geisha/jika-bukan-karenamu/
+Q03,patah hati karena ditinggal kekasih,lm_custom,7,KL-0297,Cinta Seperti Aku,Tiara Andini,1.212449,1,https://lirik.kapanlagi.com/artis/tiara-andini/cinta-seperti-aku/
+Q03,patah hati karena ditinggal kekasih,lm_custom,8,KL-0687,untuk Matahari,Tulus,1.1768429,0,https://lirik.kapanlagi.com/artis/tulus/lagu-untuk-matahari/
+Q03,patah hati karena ditinggal kekasih,lm_custom,9,KL-0399,Keajaiban Cinta,Rossa,0.9520757,0,https://lirik.kapanlagi.com/artis/rossa/keajaiban-cinta/
+Q03,patah hati karena ditinggal kekasih,lm_custom,10,KL-0577,Sebening Embun Dihatiku,Rossa,0.91656715,0,https://lirik.kapanlagi.com/artis/rossa/sebening-embun-dihatiku/
+Q03,patah hati karena ditinggal kekasih,bm25_baseline,1,KL-0380,Kekasih Terhebat,Anji,11.258696,0,https://lirik.kapanlagi.com/artis/anji/kekasih-terhebat/
+Q03,patah hati karena ditinggal kekasih,bm25_baseline,2,KL-0304,Cinta Melulu,Efek Rumah Kaca,10.031406,0,https://lirik.kapanlagi.com/artis/efek-rumah-kaca/cinta-melulu/
+Q03,patah hati karena ditinggal kekasih,bm25_baseline,3,KL-0109,Bukan Kekasih Sempurna,Anji,9.523578,0,https://lirik.kapanlagi.com/artis/anji/bukan-kekasih-sempurna/
+Q03,patah hati karena ditinggal kekasih,bm25_baseline,4,KL-0221,Selamat Jalan Kekasih,Chrisye,9.523578,1,https://lirik.kapanlagi.com/artis/chrisye/selamat-jalan-kekasih/
+Q03,patah hati karena ditinggal kekasih,bm25_baseline,5,KL-0389,Kesalahan Terindah,Fiersa Besari,9.102699,0,https://lirik.kapanlagi.com/artis/fiersa-besari/kesalahan-terindah/
+Q03,patah hati karena ditinggal kekasih,bm25_baseline,6,KL-0423,Karena Aku dan Dirimu,Anji,8.7823925,0,https://lirik.kapanlagi.com/artis/anji/karena-aku-dan-dirimu/
+Q03,patah hati karena ditinggal kekasih,bm25_baseline,7,KL-0647,Hati-Hati di Jalan,Tulus,8.69507,1,https://lirik.kapanlagi.com/artis/tulus/hati-hati-di-jalan/
+Q03,patah hati karena ditinggal kekasih,bm25_baseline,8,KL-0622,Aku Wanita Biasa,Krisdayanti,8.546837,1,https://lirik.kapanlagi.com/artis/krisdayanti/aku-wanita-biasa/
+Q03,patah hati karena ditinggal kekasih,bm25_baseline,9,KL-0515,Interaksi,Tulus,8.210537,0,https://lirik.kapanlagi.com/artis/tulus/interaksi/
+Q03,patah hati karena ditinggal kekasih,bm25_baseline,10,KL-0185,Selimut Hati,Dewa 19,8.057371,0,https://lirik.kapanlagi.com/artis/dewa-19/selimut-hati/
+Q04,persahabatan sejati,bm25_custom,1,KL-0645,Sahabat,Peterpan,14.044409,1,https://lirik.kapanlagi.com/artis/peterpan/sahabat/
+Q04,persahabatan sejati,bm25_custom,2,KL-0058,Teman Sejati,Nidji,12.246896,1,https://lirik.kapanlagi.com/artis/nidji/teman-sejati/
+Q04,persahabatan sejati,bm25_custom,3,KL-0503,Polisi Baik Hati,Slank,11.223364,0,https://lirik.kapanlagi.com/artis/slank/polisi-baik-hati/
+Q04,persahabatan sejati,bm25_custom,4,KL-0050,Sahabat Selamanya,Padi,11.2146635,1,https://lirik.kapanlagi.com/artis/padi/sahabat-selamanya/
+Q04,persahabatan sejati,bm25_custom,5,KL-0453,Bukan Cinta Manusia Biasa,Dewa 19,5.889369,0,https://lirik.kapanlagi.com/artis/dewa-19/bukan-cinta-manusia-biasa/
+Q04,persahabatan sejati,bm25_custom,6,KL-0636,S.o.s Cinta,Slank,5.5660295,0,https://lirik.kapanlagi.com/artis/slank/sos-cinta/
+Q04,persahabatan sejati,bm25_custom,7,KL-0119,Selindung,Fiersa Besari,5.4824314,0,https://lirik.kapanlagi.com/artis/fiersa-besari/selindung/
+Q04,persahabatan sejati,bm25_custom,8,KL-0415,Cinta Abadi,St 12,5.287822,0,https://lirik.kapanlagi.com/artis/st-12/cinta-abadi/
+Q04,persahabatan sejati,bm25_custom,9,KL-0460,Dewiku,St 12,5.1729074,0,https://lirik.kapanlagi.com/artis/st-12/dewiku/
+Q04,persahabatan sejati,bm25_custom,10,KL-0025,Wanita Tak Punya Malu,Bernadya,5.1280956,0,https://lirik.kapanlagi.com/artis/bernadya/wanita-tak-punya-malu/
+Q04,persahabatan sejati,lm_custom,1,KL-0058,Teman Sejati,Nidji,2.946334,1,https://lirik.kapanlagi.com/artis/nidji/teman-sejati/
+Q04,persahabatan sejati,lm_custom,2,KL-0503,Polisi Baik Hati,Slank,2.6500983,0,https://lirik.kapanlagi.com/artis/slank/polisi-baik-hati/
+Q04,persahabatan sejati,lm_custom,3,KL-0050,Sahabat Selamanya,Padi,2.3602545,1,https://lirik.kapanlagi.com/artis/padi/sahabat-selamanya/
+Q04,persahabatan sejati,lm_custom,4,KL-0645,Sahabat,Peterpan,1.8552988,1,https://lirik.kapanlagi.com/artis/peterpan/sahabat/
+Q04,persahabatan sejati,lm_custom,5,KL-0453,Bukan Cinta Manusia Biasa,Dewa 19,1.5310404,0,https://lirik.kapanlagi.com/artis/dewa-19/bukan-cinta-manusia-biasa/
+Q04,persahabatan sejati,lm_custom,6,KL-0025,Wanita Tak Punya Malu,Bernadya,1.5081387,0,https://lirik.kapanlagi.com/artis/bernadya/wanita-tak-punya-malu/
+Q04,persahabatan sejati,lm_custom,7,KL-0119,Selindung,Fiersa Besari,1.122926,0,https://lirik.kapanlagi.com/artis/fiersa-besari/selindung/
+Q04,persahabatan sejati,lm_custom,8,KL-0415,Cinta Abadi,St 12,1.0440618,0,https://lirik.kapanlagi.com/artis/st-12/cinta-abadi/
+Q04,persahabatan sejati,lm_custom,9,KL-0460,Dewiku,St 12,1.042101,0,https://lirik.kapanlagi.com/artis/st-12/dewiku/
+Q04,persahabatan sejati,lm_custom,10,KL-0101,Kebesaranmu,St 12,1.040144,0,https://lirik.kapanlagi.com/artis/st-12/kebesaranmu/
+Q04,persahabatan sejati,bm25_baseline,1,KL-0058,Teman Sejati,Nidji,13.708628,1,https://lirik.kapanlagi.com/artis/nidji/teman-sejati/
+Q04,persahabatan sejati,bm25_baseline,2,KL-0453,Bukan Cinta Manusia Biasa,Dewa 19,6.03672,0,https://lirik.kapanlagi.com/artis/dewa-19/bukan-cinta-manusia-biasa/
+Q04,persahabatan sejati,bm25_baseline,3,KL-0503,Polisi Baik Hati,Slank,5.6537204,0,https://lirik.kapanlagi.com/artis/slank/polisi-baik-hati/
+Q04,persahabatan sejati,bm25_baseline,4,KL-0257,Sebuah Lagu,Payung Teduh,5.4090834,1,https://lirik.kapanlagi.com/artis/payung-teduh/sebuah-lagu/
+Q04,persahabatan sejati,bm25_baseline,5,KL-0460,Dewiku,St 12,5.3282757,0,https://lirik.kapanlagi.com/artis/st-12/dewiku/
+Q04,persahabatan sejati,bm25_baseline,6,KL-0415,Cinta Abadi,St 12,5.2831483,0,https://lirik.kapanlagi.com/artis/st-12/cinta-abadi/
+Q04,persahabatan sejati,bm25_baseline,7,KL-0165,Petualangan,Fiersa Besari,5.263942,0,https://lirik.kapanlagi.com/artis/fiersa-besari/petualangan/
+Q04,persahabatan sejati,bm25_baseline,8,KL-0195,Di Atas Awan,Nidji,5.263942,0,https://lirik.kapanlagi.com/artis/nidji/di-atas-awan/
+Q04,persahabatan sejati,bm25_baseline,9,KL-0101,Kebesaranmu,St 12,5.152237,0,https://lirik.kapanlagi.com/artis/st-12/kebesaranmu/
+Q04,persahabatan sejati,bm25_baseline,10,KL-0025,Wanita Tak Punya Malu,Bernadya,5.0171003,0,https://lirik.kapanlagi.com/artis/bernadya/wanita-tak-punya-malu/
+Q05,perjuangan hidup dan harapan,bm25_custom,1,KL-0081,Pejuang Berkah,Kunto Aji,12.246896,1,https://lirik.kapanlagi.com/artis/kunto-aji/pejuang-berkah/
+Q05,perjuangan hidup dan harapan,bm25_custom,2,KL-0411,Harapan Tak Boleh Mati,Iwan Fals,9.333999,1,https://lirik.kapanlagi.com/artis/iwan-fals/harapan-tak-boleh-mati/
+Q05,perjuangan hidup dan harapan,bm25_custom,3,KL-0127,Hiduplah Sebelum Mati,Kunto Aji,8.994682,1,https://lirik.kapanlagi.com/artis/kunto-aji/hiduplah-sebelum-mati/
+Q05,perjuangan hidup dan harapan,bm25_custom,4,KL-0372,Ruang Hidup,St 12,8.994682,1,https://lirik.kapanlagi.com/artis/st-12/ruang-hidup/
+Q05,perjuangan hidup dan harapan,bm25_custom,5,KL-0684,Semesta Hidupku,Nidji,8.994682,0,https://lirik.kapanlagi.com/artis/nidji/semesta-hidupku/
+Q05,perjuangan hidup dan harapan,bm25_custom,6,KL-0019,Ku Harap Duka Ini Selamanya,Raisa,7.993511,0,https://lirik.kapanlagi.com/artis/raisa/ku-harap-duka-ini-selamanya/
+Q05,perjuangan hidup dan harapan,bm25_custom,7,KL-0257,Sebuah Lagu,Payung Teduh,7.768599,1,https://lirik.kapanlagi.com/artis/payung-teduh/sebuah-lagu/
+Q05,perjuangan hidup dan harapan,bm25_custom,8,KL-0203,Titik Balik di Hidupku,Virgoun,7.4863024,0,https://lirik.kapanlagi.com/artis/virgoun/titik-balik-di-hidupku/
+Q05,perjuangan hidup dan harapan,bm25_custom,9,KL-0521,Hidup Harus Terus Berjalan,Bernadya,7.4863024,1,https://lirik.kapanlagi.com/artis/bernadya/hidup-harus-terus-berjalan/
+Q05,perjuangan hidup dan harapan,bm25_custom,10,KL-0118,Jika Kau Lelah Denganku,Nadhif Basalamah,7.279191,0,https://lirik.kapanlagi.com/artis/nadhif-basalamah/jika-kau-lelah-denganku/
+Q05,perjuangan hidup dan harapan,lm_custom,1,KL-0497,Ropang,Denny Caknan,1.384139,1,https://lirik.kapanlagi.com/artis/denny-caknan/ropang/
+Q05,perjuangan hidup dan harapan,lm_custom,2,KL-0433,Merangkai Kenangan,Fiersa Besari,1.2325419,0,https://lirik.kapanlagi.com/artis/fiersa-besari/merangkai-kenangan/
+Q05,perjuangan hidup dan harapan,lm_custom,3,KL-0200,Menunggu Kamu,Anji,1.2180605,0,https://lirik.kapanlagi.com/artis/anji/menunggu-kamu/
+Q05,perjuangan hidup dan harapan,lm_custom,4,KL-0135,Uang,Via Vallen,1.0160342,1,https://lirik.kapanlagi.com/artis/via-vallen/uang/
+Q05,perjuangan hidup dan harapan,lm_custom,5,KL-0499,Perempuan Paling Cantik di Negeriku Indonesia,Dewa 19,0.99748254,1,https://lirik.kapanlagi.com/artis/dewa-19/perempuan-paling-cantik-di-negeriku-indonesia/
+Q05,perjuangan hidup dan harapan,lm_custom,6,KL-0385,Ini Laguku,Mahalini,0.96671265,0,https://lirik.kapanlagi.com/artis/mahalini/ini-laguku/
+Q05,perjuangan hidup dan harapan,lm_custom,7,KL-0081,Pejuang Berkah,Kunto Aji,0.9561287,1,https://lirik.kapanlagi.com/artis/kunto-aji/pejuang-berkah/
+Q05,perjuangan hidup dan harapan,lm_custom,8,KL-0560,Terserah,Raisa,0.94461226,0,https://lirik.kapanlagi.com/artis/raisa/terserah/
+Q05,perjuangan hidup dan harapan,lm_custom,9,KL-0209,Cerita Rindu,Fiersa Besari,0.94080275,0,https://lirik.kapanlagi.com/artis/fiersa-besari/cerita-rindu/
+Q05,perjuangan hidup dan harapan,lm_custom,10,KL-0114,Pecahkan Hatiku,Mahalini,0.9219698,0,https://lirik.kapanlagi.com/artis/mahalini/pecahkan-hatiku/
+Q05,perjuangan hidup dan harapan,bm25_baseline,1,KL-0372,Ruang Hidup,St 12,10.718039,1,https://lirik.kapanlagi.com/artis/st-12/ruang-hidup/
+Q05,perjuangan hidup dan harapan,bm25_baseline,2,KL-0433,Merangkai Kenangan,Fiersa Besari,10.012168,0,https://lirik.kapanlagi.com/artis/fiersa-besari/merangkai-kenangan/
+Q05,perjuangan hidup dan harapan,bm25_baseline,3,KL-0411,Harapan Tak Boleh Mati,Iwan Fals,9.587847,1,https://lirik.kapanlagi.com/artis/iwan-fals/harapan-tak-boleh-mati/
+Q05,perjuangan hidup dan harapan,bm25_baseline,4,KL-0257,Sebuah Lagu,Payung Teduh,8.915326,1,https://lirik.kapanlagi.com/artis/payung-teduh/sebuah-lagu/
+Q05,perjuangan hidup dan harapan,bm25_baseline,5,KL-0135,Uang,Via Vallen,8.763805,1,https://lirik.kapanlagi.com/artis/via-vallen/uang/
+Q05,perjuangan hidup dan harapan,bm25_baseline,6,KL-0177,Mengarungi Keberkahan Tuhan,Ebiet G Ade,8.335923,1,https://lirik.kapanlagi.com/artis/ebiet-g-ade/mengarungi-keberkahan-tuhan/
+Q05,perjuangan hidup dan harapan,bm25_baseline,7,KL-0463,Bangkit,Nidji,8.27207,1,https://lirik.kapanlagi.com/artis/nidji/bangkit/
+Q05,perjuangan hidup dan harapan,bm25_baseline,8,KL-0003,Hidup Bukan Sekedar Bernapas,Iwan Fals,7.855589,1,https://lirik.kapanlagi.com/artis/iwan-fals/hidup-bukan-sekedar-bernapas/
+Q05,perjuangan hidup dan harapan,bm25_baseline,9,KL-0521,Hidup Harus Terus Berjalan,Bernadya,7.855589,1,https://lirik.kapanlagi.com/artis/bernadya/hidup-harus-terus-berjalan/
+Q05,perjuangan hidup dan harapan,bm25_baseline,10,KL-0204,Bermimpi,Mahalini,7.4072866,1,https://lirik.kapanlagi.com/artis/mahalini/bermimpi/
+Q06,hujan di malam hari,bm25_custom,1,KL-0355,Hari ini,Isyana Sarasvati,13.192936,0,https://lirik.kapanlagi.com/artis/isyana-sarasvati/hari-ini/
+Q06,hujan di malam hari,bm25_custom,2,KL-0011,Semalam,Armada,12.049146,0,https://lirik.kapanlagi.com/artis/armada/semalam/
+Q06,hujan di malam hari,bm25_custom,3,KL-0488,1000 Malam,Rossa,12.049146,0,https://lirik.kapanlagi.com/artis/rossa/1000-malam/
+Q06,hujan di malam hari,bm25_custom,4,KL-0366,Genangan Hujan,Iwan Fals,10.53475,0,https://lirik.kapanlagi.com/artis/iwan-fals/genangan-hujan/
+Q06,hujan di malam hari,bm25_custom,5,KL-0654,Pada Suatu Hari,Fiersa Besari,10.53475,0,https://lirik.kapanlagi.com/artis/fiersa-besari/pada-suatu-hari/
+Q06,hujan di malam hari,bm25_custom,6,KL-0714,Hujan Turun,Sheila on 7,10.53475,1,https://lirik.kapanlagi.com/artis/sheila-on-7/hujan-turun/
+Q06,hujan di malam hari,bm25_custom,7,KL-0221,Selamat Jalan Kekasih,Chrisye,10.451427,1,https://lirik.kapanlagi.com/artis/chrisye/selamat-jalan-kekasih/
+Q06,hujan di malam hari,bm25_custom,8,KL-0167,Tertawalah,Payung Teduh,9.939708,1,https://lirik.kapanlagi.com/artis/payung-teduh/tertawalah/
+Q06,hujan di malam hari,bm25_custom,9,KL-0269,Malam Minggu,Rhoma Irama,9.621417,0,https://lirik.kapanlagi.com/artis/rhoma-irama/malam-minggu/
+Q06,hujan di malam hari,bm25_custom,10,KL-0303,Diujung Malam,Payung Teduh,9.621417,1,https://lirik.kapanlagi.com/artis/payung-teduh/diujung-malam/
+Q06,hujan di malam hari,lm_custom,1,KL-0309,Jangan Melamun Saat Hujan,Kunto Aji,1.4279101,0,https://lirik.kapanlagi.com/artis/kunto-aji/jangan-melamun-saat-hujan/
+Q06,hujan di malam hari,lm_custom,2,KL-0714,Hujan Turun,Sheila on 7,1.4086417,1,https://lirik.kapanlagi.com/artis/sheila-on-7/hujan-turun/
+Q06,hujan di malam hari,lm_custom,3,KL-0221,Selamat Jalan Kekasih,Chrisye,1.2986672,1,https://lirik.kapanlagi.com/artis/chrisye/selamat-jalan-kekasih/
+Q06,hujan di malam hari,lm_custom,4,KL-0526,Desember,Efek Rumah Kaca,1.2717153,0,https://lirik.kapanlagi.com/artis/efek-rumah-kaca/desember/
+Q06,hujan di malam hari,lm_custom,5,KL-0198,Perjalanan Cintaku,Peterpan,1.2575653,0,https://lirik.kapanlagi.com/artis/peterpan/perjalanan-cintaku/
+Q06,hujan di malam hari,lm_custom,6,KL-0390,Iritasi Ringan,Fourtwnty,1.2537957,1,https://lirik.kapanlagi.com/artis/fourtwnty/iritasi-ringan/
+Q06,hujan di malam hari,lm_custom,7,KL-0162,Sampaikan Rindu,Lyodra,1.2460045,0,https://lirik.kapanlagi.com/artis/lyodra/sampaikan-rindu/
+Q06,hujan di malam hari,lm_custom,8,KL-0641,Pergi Pagi Pulang Pagi,Armada,1.1863058,0,https://lirik.kapanlagi.com/artis/armada/pergi-pagi-pulang-pagi/
+Q06,hujan di malam hari,lm_custom,9,KL-0167,Tertawalah,Payung Teduh,1.1567318,1,https://lirik.kapanlagi.com/artis/payung-teduh/tertawalah/
+Q06,hujan di malam hari,lm_custom,10,KL-0366,Genangan Hujan,Iwan Fals,1.0994812,0,https://lirik.kapanlagi.com/artis/iwan-fals/genangan-hujan/
+Q06,hujan di malam hari,bm25_baseline,1,KL-0355,Hari ini,Isyana Sarasvati,11.258696,0,https://lirik.kapanlagi.com/artis/isyana-sarasvati/hari-ini/
+Q06,hujan di malam hari,bm25_baseline,2,KL-0366,Genangan Hujan,Iwan Fals,11.258696,0,https://lirik.kapanlagi.com/artis/iwan-fals/genangan-hujan/
+Q06,hujan di malam hari,bm25_baseline,3,KL-0714,Hujan Turun,Sheila on 7,11.258696,1,https://lirik.kapanlagi.com/artis/sheila-on-7/hujan-turun/
+Q06,hujan di malam hari,bm25_baseline,4,KL-0269,Malam Minggu,Rhoma Irama,10.718039,0,https://lirik.kapanlagi.com/artis/rhoma-irama/malam-minggu/
+Q06,hujan di malam hari,bm25_baseline,5,KL-0303,Diujung Malam,Payung Teduh,10.718039,1,https://lirik.kapanlagi.com/artis/payung-teduh/diujung-malam/
+Q06,hujan di malam hari,bm25_baseline,6,KL-0488,1000 Malam,Rossa,10.718039,0,https://lirik.kapanlagi.com/artis/rossa/1000-malam/
+Q06,hujan di malam hari,bm25_baseline,7,KL-0624,Seruling Malam,Ebiet G Ade,10.718039,0,https://lirik.kapanlagi.com/artis/ebiet-g-ade/seruling-malam/
+Q06,hujan di malam hari,bm25_baseline,8,KL-0221,Selamat Jalan Kekasih,Chrisye,10.6263,1,https://lirik.kapanlagi.com/artis/chrisye/selamat-jalan-kekasih/
+Q06,hujan di malam hari,bm25_baseline,9,KL-0390,Iritasi Ringan,Fourtwnty,10.132706,1,https://lirik.kapanlagi.com/artis/fourtwnty/iritasi-ringan/
+Q06,hujan di malam hari,bm25_baseline,10,KL-0654,Pada Suatu Hari,Fiersa Besari,9.523578,0,https://lirik.kapanlagi.com/artis/fiersa-besari/pada-suatu-hari/
+Q07,tanah air Indonesia,bm25_custom,1,KL-0122,Menjadi Indonesia,Efek Rumah Kaca,11.2146635,1,https://lirik.kapanlagi.com/artis/efek-rumah-kaca/menjadi-indonesia/
+Q07,tanah air Indonesia,bm25_custom,2,KL-0720,Nangislah Negeriku,Jamrud,9.447613,1,https://lirik.kapanlagi.com/artis/jamrud/nangislah-negeriku/
+Q07,tanah air Indonesia,bm25_custom,3,KL-0285,Air Mataku Bukan Untukmu,Armada,9.333999,0,https://lirik.kapanlagi.com/artis/armada/air-mataku-bukan-untukmu/
+Q07,tanah air Indonesia,bm25_custom,4,KL-0420,Kering Air Mataku,Geisha,9.333999,0,https://lirik.kapanlagi.com/artis/geisha/kering-air-mataku/
+Q07,tanah air Indonesia,bm25_custom,5,KL-0123,Maju,.feast,8.478197,1,https://lirik.kapanlagi.com/artis/feast/maju/
+Q07,tanah air Indonesia,bm25_custom,6,KL-0499,Perempuan Paling Cantik di Negeriku Indonesia,Dewa 19,6.9896965,1,https://lirik.kapanlagi.com/artis/dewa-19/perempuan-paling-cantik-di-negeriku-indonesia/
+Q07,tanah air Indonesia,bm25_custom,7,KL-0624,Seruling Malam,Ebiet G Ade,6.878239,0,https://lirik.kapanlagi.com/artis/ebiet-g-ade/seruling-malam/
+Q07,tanah air Indonesia,bm25_custom,8,KL-0435,Renung,Payung Teduh,6.4159546,0,https://lirik.kapanlagi.com/artis/payung-teduh/renung/
+Q07,tanah air Indonesia,bm25_custom,9,KL-0213,Di Padang Lumpuh,.feast,6.183291,1,https://lirik.kapanlagi.com/artis/feast/di-padang-lumpuh/
+Q07,tanah air Indonesia,bm25_custom,10,KL-0656,Pagi Belum Sempurna (Ft. Titi),Payung Teduh,6.0638876,0,https://lirik.kapanlagi.com/artis/payung-teduh/pagi-belum-sempurna-feat-titi/
+Q07,tanah air Indonesia,lm_custom,1,KL-0123,Maju,.feast,2.3190243,1,https://lirik.kapanlagi.com/artis/feast/maju/
+Q07,tanah air Indonesia,lm_custom,2,KL-0213,Di Padang Lumpuh,.feast,1.7818117,1,https://lirik.kapanlagi.com/artis/feast/di-padang-lumpuh/
+Q07,tanah air Indonesia,lm_custom,3,KL-0720,Nangislah Negeriku,Jamrud,1.6008093,1,https://lirik.kapanlagi.com/artis/jamrud/nangislah-negeriku/
+Q07,tanah air Indonesia,lm_custom,4,KL-0656,Pagi Belum Sempurna (Ft. Titi),Payung Teduh,1.4745728,0,https://lirik.kapanlagi.com/artis/payung-teduh/pagi-belum-sempurna-feat-titi/
+Q07,tanah air Indonesia,lm_custom,5,KL-0420,Kering Air Mataku,Geisha,1.26737,0,https://lirik.kapanlagi.com/artis/geisha/kering-air-mataku/
+Q07,tanah air Indonesia,lm_custom,6,KL-0086,Untuk Anakku Tercinta,Ebiet G. Ade,1.2571608,0,https://lirik.kapanlagi.com/artis/ebiet-g-ade/untuk-anakku-tercinta/
+Q07,tanah air Indonesia,lm_custom,7,KL-0616,Harga Satu Pil,Hindia,1.2382566,0,https://lirik.kapanlagi.com/artis/hindia/harga-satu-pil/
+Q07,tanah air Indonesia,lm_custom,8,KL-0122,Menjadi Indonesia,Efek Rumah Kaca,1.125773,1,https://lirik.kapanlagi.com/artis/efek-rumah-kaca/menjadi-indonesia/
+Q07,tanah air Indonesia,lm_custom,9,KL-0499,Perempuan Paling Cantik di Negeriku Indonesia,Dewa 19,1.1150569,1,https://lirik.kapanlagi.com/artis/dewa-19/perempuan-paling-cantik-di-negeriku-indonesia/
+Q07,tanah air Indonesia,lm_custom,10,KL-0144,Ppn 12%,Slank,1.1131208,0,https://lirik.kapanlagi.com/artis/slank/ppn-12/
+Q07,tanah air Indonesia,bm25_baseline,1,KL-0122,Menjadi Indonesia,Efek Rumah Kaca,11.9825535,1,https://lirik.kapanlagi.com/artis/efek-rumah-kaca/menjadi-indonesia/
+Q07,tanah air Indonesia,bm25_baseline,2,KL-0420,Kering Air Mataku,Geisha,10.1358795,0,https://lirik.kapanlagi.com/artis/geisha/kering-air-mataku/
+Q07,tanah air Indonesia,bm25_baseline,3,KL-0285,Air Mataku Bukan Untukmu,Armada,8.7823925,0,https://lirik.kapanlagi.com/artis/armada/air-mataku-bukan-untukmu/
+Q07,tanah air Indonesia,bm25_baseline,4,KL-0123,Maju,.feast,8.63546,1,https://lirik.kapanlagi.com/artis/feast/maju/
+Q07,tanah air Indonesia,bm25_baseline,5,KL-0499,Perempuan Paling Cantik di Negeriku Indonesia,Dewa 19,6.9312706,1,https://lirik.kapanlagi.com/artis/dewa-19/perempuan-paling-cantik-di-negeriku-indonesia/
+Q07,tanah air Indonesia,bm25_baseline,6,KL-0435,Renung,Payung Teduh,6.771432,0,https://lirik.kapanlagi.com/artis/payung-teduh/renung/
+Q07,tanah air Indonesia,bm25_baseline,7,KL-0656,Pagi Belum Sempurna (Ft. Titi),Payung Teduh,6.5572352,0,https://lirik.kapanlagi.com/artis/payung-teduh/pagi-belum-sempurna-feat-titi/
+Q07,tanah air Indonesia,bm25_baseline,8,KL-0086,Untuk Anakku Tercinta,Ebiet G. Ade,5.8940034,0,https://lirik.kapanlagi.com/artis/ebiet-g-ade/untuk-anakku-tercinta/
+Q07,tanah air Indonesia,bm25_baseline,9,KL-0029,Diam (Ft. Orkes Panawijen),Payung Teduh,5.5477686,0,https://lirik.kapanlagi.com/artis/payung-teduh/diam-feat-orkes-panawijen/
+Q07,tanah air Indonesia,bm25_baseline,10,KL-0616,Harga Satu Pil,Hindia,5.525923,0,https://lirik.kapanlagi.com/artis/hindia/harga-satu-pil/
+Q08,syukur kepada Tuhan,bm25_custom,1,KL-0456,Segala Puji Syukur,Ungu,10.193129,1,https://lirik.kapanlagi.com/artis/ungu/segala-puji-syukur/
+Q08,syukur kepada Tuhan,bm25_custom,2,KL-0177,Mengarungi Keberkahan Tuhan,Ebiet G Ade,9.333999,1,https://lirik.kapanlagi.com/artis/ebiet-g-ade/mengarungi-keberkahan-tuhan/
+Q08,syukur kepada Tuhan,bm25_custom,3,KL-0716,Kupu-Kupu Hitam Putih,Iwan Fals,9.218624,0,https://lirik.kapanlagi.com/artis/iwan-fals/kupu-kupu-hitam-putih/
+Q08,syukur kepada Tuhan,bm25_custom,4,KL-0464,Aku dan Kamu (Tuhan yang Tahu),D Masiv,7.993511,0,https://lirik.kapanlagi.com/artis/d-masiv/aku-dan-kamu-tuhan-yang-tahu/
+Q08,syukur kepada Tuhan,bm25_custom,5,KL-0561,Senyumlah,Andmesh,7.068981,1,https://lirik.kapanlagi.com/artis/andmesh/senyumlah/
+Q08,syukur kepada Tuhan,bm25_custom,6,KL-0012,Buang,Buang Waktu - Nidji,6.513689,0,https://lirik.kapanlagi.com/artis/nidji/buang-buang-waktu/
+Q08,syukur kepada Tuhan,bm25_custom,7,KL-0133,Mahiteli,Rhoma Irama,6.305741,0,https://lirik.kapanlagi.com/artis/rhoma-irama/mahiteli/
+Q08,syukur kepada Tuhan,bm25_custom,8,KL-0239,Buah Hati,Armada,6.305741,1,https://lirik.kapanlagi.com/artis/armada/buah-hati/
+Q08,syukur kepada Tuhan,bm25_custom,9,KL-0240,Laskar Pelangi,Nidji,6.075454,0,https://lirik.kapanlagi.com/artis/nidji/laskar-pelangi/
+Q08,syukur kepada Tuhan,bm25_custom,10,KL-0355,Hari ini,Isyana Sarasvati,6.075454,0,https://lirik.kapanlagi.com/artis/isyana-sarasvati/hari-ini/
+Q08,syukur kepada Tuhan,lm_custom,1,KL-0561,Senyumlah,Andmesh,2.0692437,1,https://lirik.kapanlagi.com/artis/andmesh/senyumlah/
+Q08,syukur kepada Tuhan,lm_custom,2,KL-0716,Kupu-Kupu Hitam Putih,Iwan Fals,1.7641748,0,https://lirik.kapanlagi.com/artis/iwan-fals/kupu-kupu-hitam-putih/
+Q08,syukur kepada Tuhan,lm_custom,3,KL-0012,Buang,Buang Waktu - Nidji,1.6685334,0,https://lirik.kapanlagi.com/artis/nidji/buang-buang-waktu/
+Q08,syukur kepada Tuhan,lm_custom,4,KL-0240,Laskar Pelangi,Nidji,1.283505,0,https://lirik.kapanlagi.com/artis/nidji/laskar-pelangi/
+Q08,syukur kepada Tuhan,lm_custom,5,KL-0355,Hari ini,Isyana Sarasvati,1.283505,0,https://lirik.kapanlagi.com/artis/isyana-sarasvati/hari-ini/
+Q08,syukur kepada Tuhan,lm_custom,6,KL-0177,Mengarungi Keberkahan Tuhan,Ebiet G Ade,1.14728,1,https://lirik.kapanlagi.com/artis/ebiet-g-ade/mengarungi-keberkahan-tuhan/
+Q08,syukur kepada Tuhan,lm_custom,7,KL-0698,Ali,.feast,1.0452281,0,https://lirik.kapanlagi.com/artis/feast/ali/
+Q08,syukur kepada Tuhan,lm_custom,8,KL-0624,Seruling Malam,Ebiet G Ade,1.0047846,0,https://lirik.kapanlagi.com/artis/ebiet-g-ade/seruling-malam/
+Q08,syukur kepada Tuhan,lm_custom,9,KL-0459,Status Hamba,Wali Band,0.8711439,1,https://lirik.kapanlagi.com/artis/wali-band/status-hamba/
+Q08,syukur kepada Tuhan,lm_custom,10,KL-0456,Segala Puji Syukur,Ungu,0.77751386,1,https://lirik.kapanlagi.com/artis/ungu/segala-puji-syukur/
+Q08,syukur kepada Tuhan,bm25_baseline,1,KL-0456,Segala Puji Syukur,Ungu,11.065465,1,https://lirik.kapanlagi.com/artis/ungu/segala-puji-syukur/
+Q08,syukur kepada Tuhan,bm25_baseline,2,KL-0716,Kupu-Kupu Hitam Putih,Iwan Fals,10.326523,0,https://lirik.kapanlagi.com/artis/iwan-fals/kupu-kupu-hitam-putih/
+Q08,syukur kepada Tuhan,bm25_baseline,3,KL-0177,Mengarungi Keberkahan Tuhan,Ebiet G Ade,10.1358795,1,https://lirik.kapanlagi.com/artis/ebiet-g-ade/mengarungi-keberkahan-tuhan/
+Q08,syukur kepada Tuhan,bm25_baseline,4,KL-0398,Terima Kasih Dariku.,Isyana Sarasvati,7.493577,1,https://lirik.kapanlagi.com/artis/isyana-sarasvati/terima-kasih-dariku/
+Q08,syukur kepada Tuhan,bm25_baseline,5,KL-0040,Bila Kita Ikhlas,Ebiet G. Ade,7.094694,1,https://lirik.kapanlagi.com/artis/ebiet-g-ade/bila-kita-ikhlas/
+Q08,syukur kepada Tuhan,bm25_baseline,6,KL-0075,Suar,Payung Teduh,6.9670343,0,https://lirik.kapanlagi.com/artis/payung-teduh/suar/
+Q08,syukur kepada Tuhan,bm25_baseline,7,KL-0464,Aku dan Kamu (Tuhan yang Tahu),D Masiv,6.9312706,0,https://lirik.kapanlagi.com/artis/d-masiv/aku-dan-kamu-tuhan-yang-tahu/
+Q08,syukur kepada Tuhan,bm25_baseline,8,KL-0194,Awas Jatuh Cinta,Armada,6.2800775,0,https://lirik.kapanlagi.com/artis/armada/awas-jatuh-cinta/
+Q08,syukur kepada Tuhan,bm25_baseline,9,KL-0268,Kepadamu Aku Pasrah,Ebiet G Ade,6.104736,1,https://lirik.kapanlagi.com/artis/ebiet-g-ade/kepadamu-aku-pasrah/
+Q08,syukur kepada Tuhan,bm25_baseline,10,KL-0445,Kisah Cintaku,Chrisye,5.1752195,0,https://lirik.kapanlagi.com/artis/chrisye/kisah-cintaku/
+Q09,kenangan masa kecil,bm25_custom,1,KL-0130,Dalam Kenangan,Krisdayanti,14.044409,0,https://lirik.kapanlagi.com/artis/krisdayanti/dalam-kenangan/
+Q09,kenangan masa kecil,bm25_custom,2,KL-0692,Masa Sepi,Bernadya,12.246896,0,https://lirik.kapanlagi.com/artis/bernadya/masa-sepi/
+Q09,kenangan masa kecil,bm25_custom,3,KL-0433,Merangkai Kenangan,Fiersa Besari,11.2146635,0,https://lirik.kapanlagi.com/artis/fiersa-besari/merangkai-kenangan/
+Q09,kenangan masa kecil,bm25_custom,4,KL-0313,Lilin Lilin Kecil,Chrisye,10.193129,0,https://lirik.kapanlagi.com/artis/chrisye/lilin-lilin-kecil/
+Q09,kenangan masa kecil,bm25_custom,5,KL-0341,Putar Waktu,Mahalini,9.570418,1,https://lirik.kapanlagi.com/artis/mahalini/putar-waktu/
+Q09,kenangan masa kecil,bm25_custom,6,KL-0084,Ayat-Ayat Cinta 2,Krisdayanti,7.2913427,0,https://lirik.kapanlagi.com/artis/krisdayanti/ayat-ayat-cinta-2/
+Q09,kenangan masa kecil,bm25_custom,7,KL-0088,Cemburu Mantanmu,Ayu Ting Ting,6.743558,0,https://lirik.kapanlagi.com/artis/ayu-ting-ting/cemburu-mantanmu/
+Q09,kenangan masa kecil,bm25_custom,8,KL-0654,Pada Suatu Hari,Fiersa Besari,6.278779,0,https://lirik.kapanlagi.com/artis/fiersa-besari/pada-suatu-hari/
+Q09,kenangan masa kecil,bm25_custom,9,KL-0246,Satu Kali,Tulus,6.268763,0,https://lirik.kapanlagi.com/artis/tulus/satu-kali/
+Q09,kenangan masa kecil,bm25_custom,10,KL-0255,Sederhanamu Istimewa,Fiersa Besari,5.7388587,0,https://lirik.kapanlagi.com/artis/fiersa-besari/sederhanamu-istimewa/
+Q09,kenangan masa kecil,lm_custom,1,KL-0341,Putar Waktu,Mahalini,1.7982569,1,https://lirik.kapanlagi.com/artis/mahalini/putar-waktu/
+Q09,kenangan masa kecil,lm_custom,2,KL-0246,Satu Kali,Tulus,1.6595721,0,https://lirik.kapanlagi.com/artis/tulus/satu-kali/
+Q09,kenangan masa kecil,lm_custom,3,KL-0433,Merangkai Kenangan,Fiersa Besari,1.4529014,0,https://lirik.kapanlagi.com/artis/fiersa-besari/merangkai-kenangan/
+Q09,kenangan masa kecil,lm_custom,4,KL-0130,Dalam Kenangan,Krisdayanti,1.4498435,0,https://lirik.kapanlagi.com/artis/krisdayanti/dalam-kenangan/
+Q09,kenangan masa kecil,lm_custom,5,KL-0411,Harapan Tak Boleh Mati,Iwan Fals,1.3742843,0,https://lirik.kapanlagi.com/artis/iwan-fals/harapan-tak-boleh-mati/
+Q09,kenangan masa kecil,lm_custom,6,KL-0084,Ayat-Ayat Cinta 2,Krisdayanti,1.2760375,0,https://lirik.kapanlagi.com/artis/krisdayanti/ayat-ayat-cinta-2/
+Q09,kenangan masa kecil,lm_custom,7,KL-0313,Lilin Lilin Kecil,Chrisye,1.227585,0,https://lirik.kapanlagi.com/artis/chrisye/lilin-lilin-kecil/
+Q09,kenangan masa kecil,lm_custom,8,KL-0174,Menarilah dengan Jiwamu,Isyana Sarasvati,1.2161996,0,https://lirik.kapanlagi.com/artis/isyana-sarasvati/menarilah-dengan-jiwamu/
+Q09,kenangan masa kecil,lm_custom,9,KL-0692,Masa Sepi,Bernadya,1.2072693,0,https://lirik.kapanlagi.com/artis/bernadya/masa-sepi/
+Q09,kenangan masa kecil,lm_custom,10,KL-0088,Cemburu Mantanmu,Ayu Ting Ting,1.0655966,0,https://lirik.kapanlagi.com/artis/ayu-ting-ting/cemburu-mantanmu/
+Q09,kenangan masa kecil,bm25_baseline,1,KL-0692,Masa Sepi,Bernadya,13.081502,0,https://lirik.kapanlagi.com/artis/bernadya/masa-sepi/
+Q09,kenangan masa kecil,bm25_baseline,2,KL-0130,Dalam Kenangan,Krisdayanti,11.9825535,0,https://lirik.kapanlagi.com/artis/krisdayanti/dalam-kenangan/
+Q09,kenangan masa kecil,bm25_baseline,3,KL-0433,Merangkai Kenangan,Fiersa Besari,11.9825535,0,https://lirik.kapanlagi.com/artis/fiersa-besari/merangkai-kenangan/
+Q09,kenangan masa kecil,bm25_baseline,4,KL-0313,Lilin Lilin Kecil,Chrisye,11.065465,0,https://lirik.kapanlagi.com/artis/chrisye/lilin-lilin-kecil/
+Q09,kenangan masa kecil,bm25_baseline,5,KL-0084,Ayat-Ayat Cinta 2,Krisdayanti,8.472048,0,https://lirik.kapanlagi.com/artis/krisdayanti/ayat-ayat-cinta-2/
+Q09,kenangan masa kecil,bm25_baseline,6,KL-0341,Putar Waktu,Mahalini,7.6176333,1,https://lirik.kapanlagi.com/artis/mahalini/putar-waktu/
+Q09,kenangan masa kecil,bm25_baseline,7,KL-0088,Cemburu Mantanmu,Ayu Ting Ting,7.347934,0,https://lirik.kapanlagi.com/artis/ayu-ting-ting/cemburu-mantanmu/
+Q09,kenangan masa kecil,bm25_baseline,8,KL-0246,Satu Kali,Tulus,6.810377,0,https://lirik.kapanlagi.com/artis/tulus/satu-kali/
+Q09,kenangan masa kecil,bm25_baseline,9,KL-0255,Sederhanamu Istimewa,Fiersa Besari,6.539642,0,https://lirik.kapanlagi.com/artis/fiersa-besari/sederhanamu-istimewa/
+Q09,kenangan masa kecil,bm25_baseline,10,KL-0063,Sampai Mati,Anji,5.6683936,0,https://lirik.kapanlagi.com/artis/anji/sampai-mati/
+Q10,mimpi dan cita-cita,bm25_custom,1,KL-0221,Selamat Jalan Kekasih,Chrisye,16.148094,1,https://lirik.kapanlagi.com/artis/chrisye/selamat-jalan-kekasih/
+Q10,mimpi dan cita-cita,bm25_custom,2,KL-0381,Remedi,Tulus,15.44176,0,https://lirik.kapanlagi.com/artis/tulus/remedi/
+Q10,mimpi dan cita-cita,bm25_custom,3,KL-0073,Tulang Punggung,Fiersa Besari,14.770934,0,https://lirik.kapanlagi.com/artis/fiersa-besari/tulang-punggung/
+Q10,mimpi dan cita-cita,bm25_custom,4,KL-0204,Bermimpi,Mahalini,13.192936,1,https://lirik.kapanlagi.com/artis/mahalini/bermimpi/
+Q10,mimpi dan cita-cita,bm25_custom,5,KL-0706,Sakura Dalam Pelukan,Chrisye,12.925739,0,https://lirik.kapanlagi.com/artis/chrisye/sakura-dalam-pelukan/
+Q10,mimpi dan cita-cita,bm25_custom,6,KL-0708,Bahtera Cinta,Rhoma Irama,12.613652,0,https://lirik.kapanlagi.com/artis/rhoma-irama/bahtera-cinta/
+Q10,mimpi dan cita-cita,bm25_custom,7,KL-0207,Tolong Bilang Ini Mimpi,Bernadya,10.53475,0,https://lirik.kapanlagi.com/artis/bernadya/tolong-bilang-ini-mimpi/
+Q10,mimpi dan cita-cita,bm25_custom,8,KL-0513,Jalani Mimpi,Noah,10.53475,1,https://lirik.kapanlagi.com/artis/noah/jalani-mimpi/
+Q10,mimpi dan cita-cita,bm25_custom,9,KL-0083,Serasa X Juwita,Rossa,10.30055,0,https://lirik.kapanlagi.com/artis/rossa/serasa-x-juwita/
+Q10,mimpi dan cita-cita,bm25_custom,10,KL-0354,Salam pada Rindu,Kunto Aji,10.141149,1,https://lirik.kapanlagi.com/artis/kunto-aji/salam-pada-rindu/
+Q10,mimpi dan cita-cita,lm_custom,1,KL-0221,Selamat Jalan Kekasih,Chrisye,4.475489,1,https://lirik.kapanlagi.com/artis/chrisye/selamat-jalan-kekasih/
+Q10,mimpi dan cita-cita,lm_custom,2,KL-0073,Tulang Punggung,Fiersa Besari,3.7565873,0,https://lirik.kapanlagi.com/artis/fiersa-besari/tulang-punggung/
+Q10,mimpi dan cita-cita,lm_custom,3,KL-0381,Remedi,Tulus,3.269312,0,https://lirik.kapanlagi.com/artis/tulus/remedi/
+Q10,mimpi dan cita-cita,lm_custom,4,KL-0083,Serasa X Juwita,Rossa,3.1361463,0,https://lirik.kapanlagi.com/artis/rossa/serasa-x-juwita/
+Q10,mimpi dan cita-cita,lm_custom,5,KL-0706,Sakura Dalam Pelukan,Chrisye,2.6656191,0,https://lirik.kapanlagi.com/artis/chrisye/sakura-dalam-pelukan/
+Q10,mimpi dan cita-cita,lm_custom,6,KL-0708,Bahtera Cinta,Rhoma Irama,2.657912,0,https://lirik.kapanlagi.com/artis/rhoma-irama/bahtera-cinta/
+Q10,mimpi dan cita-cita,lm_custom,7,KL-0354,Salam pada Rindu,Kunto Aji,1.7406485,1,https://lirik.kapanlagi.com/artis/kunto-aji/salam-pada-rindu/
+Q10,mimpi dan cita-cita,lm_custom,8,KL-0254,Masih Ada Waktunya,Nadhif Basalamah,1.7175269,1,https://lirik.kapanlagi.com/artis/nadhif-basalamah/masih-ada-waktunya/
+Q10,mimpi dan cita-cita,lm_custom,9,KL-0011,Semalam,Armada,1.300889,0,https://lirik.kapanlagi.com/artis/armada/semalam/
+Q10,mimpi dan cita-cita,lm_custom,10,KL-0559,Kelana,Tulus,1.1916518,1,https://lirik.kapanlagi.com/artis/tulus/kelana/
+Q10,mimpi dan cita-cita,bm25_baseline,1,KL-0221,Selamat Jalan Kekasih,Chrisye,16.964844,1,https://lirik.kapanlagi.com/artis/chrisye/selamat-jalan-kekasih/
+Q10,mimpi dan cita-cita,bm25_baseline,2,KL-0073,Tulang Punggung,Fiersa Besari,14.727011,0,https://lirik.kapanlagi.com/artis/fiersa-besari/tulang-punggung/
+Q10,mimpi dan cita-cita,bm25_baseline,3,KL-0706,Sakura Dalam Pelukan,Chrisye,14.081372,0,https://lirik.kapanlagi.com/artis/chrisye/sakura-dalam-pelukan/
+Q10,mimpi dan cita-cita,bm25_baseline,4,KL-0708,Bahtera Cinta,Rhoma Irama,13.584747,0,https://lirik.kapanlagi.com/artis/rhoma-irama/bahtera-cinta/
+Q10,mimpi dan cita-cita,bm25_baseline,5,KL-0513,Jalani Mimpi,Noah,11.9825535,1,https://lirik.kapanlagi.com/artis/noah/jalani-mimpi/
+Q10,mimpi dan cita-cita,bm25_baseline,6,KL-0083,Serasa X Juwita,Rossa,11.809734,0,https://lirik.kapanlagi.com/artis/rossa/serasa-x-juwita/
+Q10,mimpi dan cita-cita,bm25_baseline,7,KL-0354,Salam pada Rindu,Kunto Aji,10.288192,1,https://lirik.kapanlagi.com/artis/kunto-aji/salam-pada-rindu/
+Q10,mimpi dan cita-cita,bm25_baseline,8,KL-0254,Masih Ada Waktunya,Nadhif Basalamah,9.834863,1,https://lirik.kapanlagi.com/artis/nadhif-basalamah/masih-ada-waktunya/
+Q10,mimpi dan cita-cita,bm25_baseline,9,KL-0207,Tolong Bilang Ini Mimpi,Bernadya,8.7823925,0,https://lirik.kapanlagi.com/artis/bernadya/tolong-bilang-ini-mimpi/
+Q10,mimpi dan cita-cita,bm25_baseline,10,KL-0381,Remedi,Tulus,8.689468,0,https://lirik.kapanlagi.com/artis/tulus/remedi/
+Q11,kesepian dan sendiri,bm25_custom,1,KL-0258,Kesepian,Efek Rumah Kaca,13.192936,1,https://lirik.kapanlagi.com/artis/efek-rumah-kaca/lagu-kesepian/
+Q11,kesepian dan sendiri,bm25_custom,2,KL-0173,2025 Masih Asik Sendiri,Kunto Aji,11.2146635,1,https://lirik.kapanlagi.com/artis/kunto-aji/2025-masih-asik-sendiri/
+Q11,kesepian dan sendiri,bm25_custom,3,KL-0180,Terdiam Sepi,Via Vallen,10.53475,1,https://lirik.kapanlagi.com/artis/via-vallen/terdiam-sepi/
+Q11,kesepian dan sendiri,bm25_custom,4,KL-0692,Masa Sepi,Bernadya,10.53475,1,https://lirik.kapanlagi.com/artis/bernadya/masa-sepi/
+Q11,kesepian dan sendiri,bm25_custom,5,KL-0602,Biar Ku Sendiri,Noah,9.333999,1,https://lirik.kapanlagi.com/artis/noah/biar-ku-sendiri/
+Q11,kesepian dan sendiri,bm25_custom,6,KL-0432,Bersimpuh,Nadhif Basalamah,7.178028,1,https://lirik.kapanlagi.com/artis/nadhif-basalamah/bersimpuh/
+Q11,kesepian dan sendiri,bm25_custom,7,KL-0410,Kosong,Dewa 19,6.1689086,1,https://lirik.kapanlagi.com/artis/dewa-19/kosong/
+Q11,kesepian dan sendiri,bm25_custom,8,KL-0401,Gelap 'kan Sirna,Chrisye,5.680428,1,https://lirik.kapanlagi.com/artis/chrisye/gelap-kan-sirna/
+Q11,kesepian dan sendiri,bm25_custom,9,KL-0124,"Apa Kabar, Ayah?",Hindia,5.1489735,1,https://lirik.kapanlagi.com/artis/hindia/apa-kabar-ayah/
+Q11,kesepian dan sendiri,bm25_custom,10,KL-0195,Di Atas Awan,Nidji,5.0773587,0,https://lirik.kapanlagi.com/artis/nidji/di-atas-awan/
+Q11,kesepian dan sendiri,lm_custom,1,KL-0258,Kesepian,Efek Rumah Kaca,1.6462421,1,https://lirik.kapanlagi.com/artis/efek-rumah-kaca/lagu-kesepian/
+Q11,kesepian dan sendiri,lm_custom,2,KL-0173,2025 Masih Asik Sendiri,Kunto Aji,1.5289534,1,https://lirik.kapanlagi.com/artis/kunto-aji/2025-masih-asik-sendiri/
+Q11,kesepian dan sendiri,lm_custom,3,KL-0612,Argumentasi Dimensi,Fourtwnty,1.0083953,0,https://lirik.kapanlagi.com/artis/fourtwnty/argumentasi-dimensi/
+Q11,kesepian dan sendiri,lm_custom,4,KL-0432,Bersimpuh,Nadhif Basalamah,0.9986793,1,https://lirik.kapanlagi.com/artis/nadhif-basalamah/bersimpuh/
+Q11,kesepian dan sendiri,lm_custom,5,KL-0621,Hati Tak Bertuan,Rossa,0.9050126,1,https://lirik.kapanlagi.com/artis/rossa/hati-tak-bertuan/
+Q11,kesepian dan sendiri,lm_custom,6,KL-0148,Selimut Tetangga,Repvblik,0.8936273,0,https://lirik.kapanlagi.com/artis/repvblik/selimut-tetangga/
+Q11,kesepian dan sendiri,lm_custom,7,KL-0692,Masa Sepi,Bernadya,0.8898608,1,https://lirik.kapanlagi.com/artis/bernadya/masa-sepi/
+Q11,kesepian dan sendiri,lm_custom,8,KL-0180,Terdiam Sepi,Via Vallen,0.8124992,1,https://lirik.kapanlagi.com/artis/via-vallen/terdiam-sepi/
+Q11,kesepian dan sendiri,lm_custom,9,KL-0290,Menemaniku,Noah,0.74988645,1,https://lirik.kapanlagi.com/artis/noah/menemaniku/
+Q11,kesepian dan sendiri,lm_custom,10,KL-0577,Sebening Embun Dihatiku,Rossa,0.74988645,0,https://lirik.kapanlagi.com/artis/rossa/sebening-embun-dihatiku/
+Q11,kesepian dan sendiri,bm25_baseline,1,KL-0258,Kesepian,Efek Rumah Kaca,15.995809,1,https://lirik.kapanlagi.com/artis/efek-rumah-kaca/lagu-kesepian/
+Q11,kesepian dan sendiri,bm25_baseline,2,KL-0602,Biar Ku Sendiri,Noah,10.1358795,1,https://lirik.kapanlagi.com/artis/noah/biar-ku-sendiri/
+Q11,kesepian dan sendiri,bm25_baseline,3,KL-0173,2025 Masih Asik Sendiri,Kunto Aji,8.7823925,1,https://lirik.kapanlagi.com/artis/kunto-aji/2025-masih-asik-sendiri/
+Q11,kesepian dan sendiri,bm25_baseline,4,KL-0148,Selimut Tetangga,Repvblik,8.101056,0,https://lirik.kapanlagi.com/artis/repvblik/selimut-tetangga/
+Q11,kesepian dan sendiri,bm25_baseline,5,KL-0407,Ku Puja Puja,Happy Asmara,7.9480314,0,https://lirik.kapanlagi.com/artis/happy-asmara/ku-puja-puja/
+Q11,kesepian dan sendiri,bm25_baseline,6,KL-0411,Harapan Tak Boleh Mati,Iwan Fals,7.179416,0,https://lirik.kapanlagi.com/artis/iwan-fals/harapan-tak-boleh-mati/
+Q11,kesepian dan sendiri,bm25_baseline,7,KL-0023,Tulang dan Nadi,Tiara Andini,6.8156204,0,https://lirik.kapanlagi.com/artis/tiara-andini/tulang-dan-nadi/
+Q11,kesepian dan sendiri,bm25_baseline,8,KL-0143,Baik dan Burukmu,Ungu,6.8156204,0,https://lirik.kapanlagi.com/artis/ungu/baik-dan-burukmu/
+Q11,kesepian dan sendiri,bm25_baseline,9,KL-0334,Aku dan Bintang,Peterpan,6.8156204,0,https://lirik.kapanlagi.com/artis/peterpan/aku-dan-bintang/
+Q11,kesepian dan sendiri,bm25_baseline,10,KL-0359,Qur'an dan Koran,Rhoma Irama,6.8156204,0,https://lirik.kapanlagi.com/artis/rhoma-irama/quran-dan-koran/
+Q12,cinta tak sampai,bm25_custom,1,KL-0546,Kasih Tak Sampai,Padi,12.841269,1,https://lirik.kapanlagi.com/artis/padi/kasih-tak-sampai/
+Q12,cinta tak sampai,bm25_custom,2,KL-0276,Kita Tidak Sedang Bercinta Lagi,Dewa 19,9.878013,1,https://lirik.kapanlagi.com/artis/dewa-19/kita-tidak-sedang-bercinta-lagi/
+Q12,cinta tak sampai,bm25_custom,3,KL-0063,Sampai Mati,Anji,8.741764,0,https://lirik.kapanlagi.com/artis/anji/sampai-mati/
+Q12,cinta tak sampai,bm25_custom,4,KL-0162,Sampaikan Rindu,Lyodra,8.741764,0,https://lirik.kapanlagi.com/artis/lyodra/sampaikan-rindu/
+Q12,cinta tak sampai,bm25_custom,5,KL-0517,Sampai Tua Nanti,Andmesh,8.741764,0,https://lirik.kapanlagi.com/artis/andmesh/sampai-tua-nanti/
+Q12,cinta tak sampai,bm25_custom,6,KL-0068,Sampai Menutup Mata,Mahalini,7.275798,0,https://lirik.kapanlagi.com/artis/mahalini/sampai-menutup-mata/
+Q12,cinta tak sampai,bm25_custom,7,KL-0072,Bergema Sampai Selamanya,Nadhif Basalamah,7.275798,0,https://lirik.kapanlagi.com/artis/nadhif-basalamah/bergema-sampai-selamanya/
+Q12,cinta tak sampai,bm25_custom,8,KL-0609,Kita Kubur Sampai Mati,Bernadya,7.275798,1,https://lirik.kapanlagi.com/artis/bernadya/kita-kubur-sampai-mati/
+Q12,cinta tak sampai,bm25_custom,9,KL-0067,Tak Setara,Virgoun,6.686832,1,https://lirik.kapanlagi.com/artis/virgoun/tak-setara/
+Q12,cinta tak sampai,bm25_custom,10,KL-0243,Tak Ada yang Abadi,Peterpan,6.686832,1,https://lirik.kapanlagi.com/artis/peterpan/tak-ada-yang-abadi/
+Q12,cinta tak sampai,lm_custom,1,KL-0619,Mercusuar,Kunto Aji,0.7413016,0,https://lirik.kapanlagi.com/artis/kunto-aji/mercusuar/
+Q12,cinta tak sampai,lm_custom,2,KL-0068,Sampai Menutup Mata,Mahalini,0.7185427,0,https://lirik.kapanlagi.com/artis/mahalini/sampai-menutup-mata/
+Q12,cinta tak sampai,lm_custom,3,KL-0399,Keajaiban Cinta,Rossa,0.6977091,0,https://lirik.kapanlagi.com/artis/rossa/keajaiban-cinta/
+Q12,cinta tak sampai,lm_custom,4,KL-0689,Jangan Rubah Takdirku,Andmesh,0.5851019,0,https://lirik.kapanlagi.com/artis/andmesh/jangan-rubah-takdirku/
+Q12,cinta tak sampai,lm_custom,5,KL-0141,16/01 Ft. Sandrayati Fay,Iwan Fals,0.5407731,0,https://lirik.kapanlagi.com/artis/iwan-fals/1601-feat-sandrayati-fay/
+Q12,cinta tak sampai,lm_custom,6,KL-0355,Hari ini,Isyana Sarasvati,0.538618,0,https://lirik.kapanlagi.com/artis/isyana-sarasvati/hari-ini/
+Q12,cinta tak sampai,lm_custom,7,KL-0162,Sampaikan Rindu,Lyodra,0.5367005,0,https://lirik.kapanlagi.com/artis/lyodra/sampaikan-rindu/
+Q12,cinta tak sampai,lm_custom,8,KL-0584,Ojo Nesu Nesu,Nella Kharisma,0.5123937,0,https://lirik.kapanlagi.com/artis/nella-kharisma/ojo-nesu-nesu/
+Q12,cinta tak sampai,lm_custom,9,KL-0066,Kita & Doa,Andmesh,0.5118946,0,https://lirik.kapanlagi.com/artis/andmesh/kita-doa/
+Q12,cinta tak sampai,lm_custom,10,KL-0299,Menyenangkan Mengenalmu,Bernadya,0.49065655,1,https://lirik.kapanlagi.com/artis/bernadya/menyenangkan-mengenalmu/
+Q12,cinta tak sampai,bm25_baseline,1,KL-0546,Kasih Tak Sampai,Padi,14.443499,1,https://lirik.kapanlagi.com/artis/padi/kasih-tak-sampai/
+Q12,cinta tak sampai,bm25_baseline,2,KL-0063,Sampai Mati,Anji,9.619091,0,https://lirik.kapanlagi.com/artis/anji/sampai-mati/
+Q12,cinta tak sampai,bm25_baseline,3,KL-0068,Sampai Menutup Mata,Mahalini,8.136659,0,https://lirik.kapanlagi.com/artis/mahalini/sampai-menutup-mata/
+Q12,cinta tak sampai,bm25_baseline,4,KL-0072,Bergema Sampai Selamanya,Nadhif Basalamah,8.136659,0,https://lirik.kapanlagi.com/artis/nadhif-basalamah/bergema-sampai-selamanya/
+Q12,cinta tak sampai,bm25_baseline,5,KL-0517,Sampai Tua Nanti,Andmesh,8.136659,0,https://lirik.kapanlagi.com/artis/andmesh/sampai-tua-nanti/
+Q12,cinta tak sampai,bm25_baseline,6,KL-0588,Cinta,Dewa 19,7.52827,0,https://lirik.kapanlagi.com/artis/dewa-19/lagu-cinta/
+Q12,cinta tak sampai,bm25_baseline,7,KL-0644,Cinta,Geisha,7.52827,0,https://lirik.kapanlagi.com/artis/geisha/lagu-cinta/
+Q12,cinta tak sampai,bm25_baseline,8,KL-0067,Tak Setara,Virgoun,7.455895,1,https://lirik.kapanlagi.com/artis/virgoun/tak-setara/
+Q12,cinta tak sampai,bm25_baseline,9,KL-0326,Tak Sempurna,Jamrud,7.455895,0,https://lirik.kapanlagi.com/artis/jamrud/tak-sempurna/
+Q12,cinta tak sampai,bm25_baseline,10,KL-0496,Tak Ikhlasno,Happy Asmara,7.455895,1,https://lirik.kapanlagi.com/artis/happy-asmara/tak-ikhlasno/

@@ -1,0 +1,3 @@
+set ES_JAVA_OPTS=-Xms512m -Xmx512m
+
+"%TEMP%\es815\elasticsearch-8.15.1\bin\elasticsearch.bat" -E discovery.type=single-node -E xpack.security.enabled=false

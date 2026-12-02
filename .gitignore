@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.DS_Store
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Logs sementara (data crawl utama tetap di-commit)
+*.log
+!data/raw/crawl_log.csv
+
+# Model / cache besar
+.cache/

@@ -1,0 +1,220 @@
+query_id,doc_id,relevance,judged_by,notes
+Q01,KL-0017,0,manual-anggota,Bukan tentang cinta tulus; lebih ke hubungan/curiga.
+Q01,KL-0043,0,manual-anggota,"Deklarasi cinta umum, tidak spesifik tulus/ikhlas."
+Q01,KL-0045,0,manual-anggota,"Tema pengganti/cinta segitiga, bukan cinta tulus."
+Q01,KL-0110,1,manual-anggota,Eksplisit menyebut dicintai dengan tulus dan memberi cinta.
+Q01,KL-0136,1,manual-anggota,Lirik menegaskan cinta tulus/ora semu.
+Q01,KL-0150,0,manual-anggota,Tentang cinta yang hilang/putus.
+Q01,KL-0159,0,manual-anggota,"Tentang jatuh cinta, bukan fokus ketulusan."
+Q01,KL-0160,0,manual-anggota,"Tentang kehilangan/patah hati, bukan cinta tulus."
+Q01,KL-0205,1,manual-anggota,Menyebut tanda cinta yang tulus dari hati.
+Q01,KL-0220,1,manual-anggota,Tema cinta/sayang; ada nuansa cinta sejati yang ditawarkan.
+Q01,KL-0250,1,manual-anggota,"Cinta setia seumur hidup, selaras dengan cinta tulus."
+Q01,KL-0294,1,manual-anggota,Ada ungkapan kasih sayang setulus pesanmu; tema cinta tulus.
+Q01,KL-0419,1,manual-anggota,Menyerahkan hati sepenuh hati; cinta tulus.
+Q01,KL-0562,1,manual-anggota,"Janji satu cinta setia, relevan dengan cinta tulus."
+Q01,KL-0564,0,manual-anggota,"Lebih ke cinta terlarang/terlanjur, bukan cinta tulus."
+Q01,KL-0588,1,manual-anggota,Menggambarkan cinta sesungguhnya dengan pengorbanan.
+Q01,KL-0594,0,manual-anggota,"Tentang mencari penerimaan, bukan fokus cinta tulus."
+Q01,KL-0636,0,manual-anggota,"Kritik sosial, bukan lagu cinta tulus romantis."
+Q01,KL-0644,0,manual-anggota,"Lagu jatuh cinta, tidak secara khusus tentang ketulusan."
+Q01,KL-0649,1,manual-anggota,Ungkapan cinta luar biasa yang tulus/devoted.
+Q01,KL-0665,1,manual-anggota,Mencari cinta sejati/tulus lewat doa dan penantian.
+Q02,KL-0044,1,manual-anggota,Dadi Dunga dari perspektif ibu melahirkan anak; kuat terkait ibu.
+Q02,KL-0048,0,manual-anggota,"Kangen pada kekasih, bukan ibu."
+Q02,KL-0098,0,manual-anggota,"Bunga rindu, bukan tentang ibu."
+Q02,KL-0103,1,manual-anggota,"Doa untuk ibu, kasih sayang dan rindu/terima kasih pada ibu."
+Q02,KL-0162,0,manual-anggota,"Sampaikan rindu pada kekasih/seseorang, bukan ibu."
+Q02,KL-0164,0,manual-anggota,"Permintaan maaf dalam hubungan, bukan rindu ibu."
+Q02,KL-0178,1,manual-anggota,Kandungan: perspektif orang tua/ibu-ayah; terkait ibu/keluarga kuat.
+Q02,KL-0209,1,manual-anggota,Cerita rindu pulang dan menyebut hangatnya peluk ibunda.
+Q02,KL-0234,0,manual-anggota,"My Rinduku, rindu romantis."
+Q02,KL-0268,0,manual-anggota,"Kepasrahan kepada Tuhan, bukan rindu ibu."
+Q02,KL-0346,0,manual-anggota,"Celengan rindu, rindu pada kekasih/jarak."
+Q02,KL-0354,0,manual-anggota,"Salam pada rindu, tema rindu umum/rumah tapi tidak spesifik ibu."
+Q02,KL-0362,0,manual-anggota,"Cinta pada milik orang, bukan ibu."
+Q02,KL-0406,0,manual-anggota,"Nglamar, lagu pernikahan, bukan rindu kepada ibu."
+Q02,KL-0459,0,manual-anggota,"Lagu religius status hamba, bukan rindu ibu."
+Q02,KL-0471,1,manual-anggota,"Rindu pada seseorang yang telah pergi; bisa ditafsirkan umum, bukan spesifik ibu."
+Q02,KL-0576,0,manual-anggota,"Aku rindu pada kekasih/seseorang, bukan ibu."
+Q02,KL-0646,0,manual-anggota,"Cinta bukan dusta, patah hati, bukan ibu."
+Q03,KL-0014,0,manual-anggota,"Diselamatkan oleh cinta baru setelah patah, fokus pemulihan; borderline tapi intent patah hati ditinggal kekasih kurang tepat."
+Q03,KL-0067,1,manual-anggota,Tak Setara: perpisahan/keputusan pergi karena hubungan tak setara; patah hati.
+Q03,KL-0109,0,manual-anggota,"Konflik hubungan, bukan jelas ditinggal kekasih."
+Q03,KL-0113,0,manual-anggota,"Pesan orang tua ke anak, bukan patah hati ditinggal kekasih."
+Q03,KL-0116,1,manual-anggota,"Teganya Kau: diselingkuhi/ditinggal secara emosional, patah hati."
+Q03,KL-0185,0,manual-anggota,"Selimut Hati, lagu cinta romantis."
+Q03,KL-0221,1,manual-anggota,"Selamat Jalan Kekasih: kekasih pergi mengejar cita-cita, perpisahan."
+Q03,KL-0283,0,manual-anggota,"Rasa yang tertinggal, tema cinta tapi tidak jelas ditinggal kekasih."
+Q03,KL-0295,1,manual-anggota,Melihat mantan dengan kekasih baru; patah hati/perpisahan.
+Q03,KL-0297,1,manual-anggota,"Cinta Seperti Aku: dilukai kekasih, patah hati."
+Q03,KL-0304,0,manual-anggota,"Kritik lagu cinta melulu, bukan patah hati pribadi."
+Q03,KL-0358,1,manual-anggota,"Pergilah Kasih: ditinggalkan kekasih, patah hati jelas."
+Q03,KL-0380,0,manual-anggota,"Cinta/pujian kekasih terhebat, bukan patah hati."
+Q03,KL-0389,0,manual-anggota,"Kesalahan terindah, refleksi hubungan, bukan fokus ditinggal."
+Q03,KL-0398,0,manual-anggota,"Terima kasih atas kenangan, perpisahan lembut bukan fokus patah hati ditinggal."
+Q03,KL-0399,0,manual-anggota,Menemukan cinta baru setelah mencoba; lebih ke harapan.
+Q03,KL-0404,0,manual-anggota,"Rindu pada kekasih, bukan ditinggal/patah hati."
+Q03,KL-0423,0,manual-anggota,"Cinta yang tak terpisahkan, kebalikan."
+Q03,KL-0515,0,manual-anggota,"Interaksi, harapan kedekatan, bukan patah hati ditinggal."
+Q03,KL-0577,0,manual-anggota,"Lagu bahagia menemukan cinta baru, bukan patah hati."
+Q03,KL-0599,1,manual-anggota,Pergilah Kasih versi D'Masiv: ditinggalkan begitu saja.
+Q03,KL-0622,1,manual-anggota,"Aku Wanita Biasa: sakit luka karena cinta, patah hati."
+Q03,KL-0647,1,manual-anggota,Hati-Hati di Jalan: perpisahan/patah hati karena hubungan berakhir.
+Q03,KL-0687,0,manual-anggota,"Motivasi/untuk matahari, bukan patah hati."
+Q04,KL-0025,0,manual-anggota,"Tentang cinta/wanita, bukan persahabatan."
+Q04,KL-0050,1,manual-anggota,Sahabat Selamanya: persahabatan sejati/selamanya.
+Q04,KL-0058,1,manual-anggota,Teman Sejati: eksplisit tentang teman sejati.
+Q04,KL-0101,0,manual-anggota,"KebesaranMu, lagu religius."
+Q04,KL-0119,0,manual-anggota,"Selindung, tentang cinta/rindu, bukan persahabatan."
+Q04,KL-0165,0,manual-anggota,"Petualangan/alam, bukan persahabatan sejati."
+Q04,KL-0195,0,manual-anggota,"Di Atas Awan: ada persahabatan kita, tapi tema lebih ke semangat/impian; borderline, beri 1."
+Q04,KL-0257,1,manual-anggota,Sebuah Lagu: duduk bersama teman/persahabatan melunturkan lelah.
+Q04,KL-0415,0,manual-anggota,"Cinta Abadi, lagu cinta romantis."
+Q04,KL-0453,0,manual-anggota,"Bukan Cinta Manusia Biasa: tentang cinta pada seseorang/Tuhan, bukan sahabat."
+Q04,KL-0460,0,manual-anggota,"Dewiku, lagu cinta."
+Q04,KL-0503,0,manual-anggota,"Polisi Baik Hati, bukan persahabatan."
+Q04,KL-0636,0,manual-anggota,"SOS Cinta, kritik sosial; ada kata sahabat mengkhianati tapi tema utama bukan persahabatan sejati."
+Q04,KL-0645,1,manual-anggota,Sahabat: eksplisit tentang sahabat sejati.
+Q05,KL-0003,1,manual-anggota,Hidup Bukan Sekedar Bernapas: motivasi hidup dan harapan.
+Q05,KL-0019,0,manual-anggota,"Duka/kehilangan, bukan perjuangan hidup dan harapan."
+Q05,KL-0081,1,manual-anggota,"Pejuang Berkah: perjuangan, doa, harapan."
+Q05,KL-0114,0,manual-anggota,"Hubungan cinta, bukan perjuangan hidup."
+Q05,KL-0118,0,manual-anggota,"Hubungan/lelah bertengkar, bukan perjuangan hidup umum."
+Q05,KL-0127,1,manual-anggota,"Hiduplah Sebelum Mati: motivasi hidup, makna hidup."
+Q05,KL-0135,1,manual-anggota,"Uang: hidup adalah perjuangan, kerja keras."
+Q05,KL-0177,1,manual-anggota,"Doa ulang tahun, harapan dan keberkahan Tuhan."
+Q05,KL-0200,0,manual-anggota,"Menunggu kekasih, bukan perjuangan hidup."
+Q05,KL-0203,0,manual-anggota,"Titik balik hidup/cinta, lebih personal-romantis."
+Q05,KL-0204,1,manual-anggota,"Bermimpi: angan-angan, harapan, cita-cita."
+Q05,KL-0209,0,manual-anggota,"Rindu pulang/kampung, bukan perjuangan hidup dan harapan utama."
+Q05,KL-0257,1,manual-anggota,Perjuangan dan masa sulit disebut eksplisit.
+Q05,KL-0372,1,manual-anggota,Ruang Hidup: perjuangan hidup berat.
+Q05,KL-0385,0,manual-anggota,"Perjuangan cinta, bukan perjuangan hidup umum; borderline 0."
+Q05,KL-0411,1,manual-anggota,Harapan Tak Boleh Mati: perjuangan hidup dan harapan jelas.
+Q05,KL-0433,0,manual-anggota,"Kenangan/perpisahan, bukan perjuangan hidup dan harapan."
+Q05,KL-0463,1,manual-anggota,"Bangkit: bertahan hidup, menang melawan cobaan."
+Q05,KL-0497,1,manual-anggota,Ropang: perjuangan hidup ekonomi/kerja keras.
+Q05,KL-0499,1,manual-anggota,Semangat perjuangan cinta/nasionalisme; ada unsur perjuangan dan harapan.
+Q05,KL-0521,1,manual-anggota,Hidup Harus Terus Berjalan: bangkit dan harapan.
+Q05,KL-0560,0,manual-anggota,"Hubungan cinta ragu-ragu, bukan perjuangan hidup."
+Q05,KL-0684,0,manual-anggota,"Lagu cinta/obsesi, bukan perjuangan hidup dan harapan."
+Q06,KL-0011,0,manual-anggota,"Semalam bermimpi, bukan hujan."
+Q06,KL-0162,0,manual-anggota,"Sampaikan Rindu: hujan rintikkan, malam tidak eksplisit."
+Q06,KL-0167,1,manual-anggota,Ada 'Malam ini bintang menemani' dan tema hujan/mendung; memuat suasana hujan/malam.
+Q06,KL-0198,0,manual-anggota,"Perjalanan Cintaku: hujan tak tertahankan, tidak malam."
+Q06,KL-0221,1,manual-anggota,Selamat Jalan Kekasih: rintik hujan menemani sunyinya malam ini - eksplisit hujan dan malam.
+Q06,KL-0269,0,manual-anggota,"Malam Minggu, malam tapi tidak hujan."
+Q06,KL-0303,1,manual-anggota,"Diujung Malam: malam jelas, suasana gelap; hujan tidak eksplisit? lirik fokus malam - kurang hujan."
+Q06,KL-0309,0,manual-anggota,"Jangan Melamun Saat Hujan: hujan jelas, tapi malam tidak disebut."
+Q06,KL-0355,0,manual-anggota,"Hari Ini, tidak tentang hujan malam."
+Q06,KL-0366,0,manual-anggota,"Genangan Hujan ada hujan, tapi tidak spesifik malam hari."
+Q06,KL-0390,1,manual-anggota,Iritasi Ringan: 'Melukis awan di tengah malam Hujan datang malam tenang' - eksplisit hujan dan malam.
+Q06,KL-0488,0,manual-anggota,"1000 Malam, malam tapi tidak hujan."
+Q06,KL-0526,0,manual-anggota,"Desember: hujan disebut, malam tidak eksplisit."
+Q06,KL-0624,0,manual-anggota,"Seruling Malam: malam jelas, tapi hujan tidak disebut."
+Q06,KL-0641,0,manual-anggota,"Pergi Pagi Pulang Pagi: panas hujan disebut umum, bukan suasana hujan malam."
+Q06,KL-0654,0,manual-anggota,"Pada Suatu Hari, bukan hujan malam."
+Q06,KL-0714,1,manual-anggota,"Hujan Turun: hujan jelas; suasana gelap/malam terasa? 'Waktu hujan turun di sudut gelap mataku' - nuansa malam/gelap, relevan."
+Q07,KL-0029,0,manual-anggota,"Diam: puisi alam, bukan tanah air."
+Q07,KL-0086,0,manual-anggota,"Untuk Anakku Tercinta: keluarga, bukan tanah air."
+Q07,KL-0122,1,manual-anggota,Menjadi Indonesia: eksplisit tentang Indonesia/tanah air.
+Q07,KL-0123,1,manual-anggota,"Maju (.feast): kritik sosial/patriotisme generasi, nuansa tanah air."
+Q07,KL-0144,0,manual-anggota,"PPN 12%: kritik kebijakan, nuansa Indonesia tapi lemah; borderline 0."
+Q07,KL-0213,1,manual-anggota,Di Padang Lumpuh: kritik sosial politik negeri.
+Q07,KL-0285,0,manual-anggota,Air Mataku Bukan Untukmu: lagu putus cinta.
+Q07,KL-0420,0,manual-anggota,Kering Air Mataku: patah hati.
+Q07,KL-0435,0,manual-anggota,"Renung: refleksi pandemi, bukan nasionalisme/tanah air."
+Q07,KL-0499,1,manual-anggota,Perempuan Paling Cantik di Negeriku Indonesia: eksplisit Indonesia.
+Q07,KL-0616,0,manual-anggota,"Harga Satu Pil: kritik sosial/narkoba, tidak spesifik tanah air Indonesia."
+Q07,KL-0624,0,manual-anggota,Seruling Malam: bukan tema tanah air.
+Q07,KL-0656,0,manual-anggota,"Pagi Belum Sempurna: alam/pagi, bukan tanah air."
+Q07,KL-0720,1,manual-anggota,Nangislah Negeriku: kritik/kepedulian pada negeri.
+Q08,KL-0012,0,manual-anggota,"Buang Waktu: keluh kesah, bukan syukur."
+Q08,KL-0040,1,manual-anggota,"Bila Kita Ikhlas: religius, bersyukur/ikhlas kepada Tuhan."
+Q08,KL-0075,0,manual-anggota,"Suar: puisi/spiritual samar, bukan jelas syukur Tuhan."
+Q08,KL-0133,0,manual-anggota,"Mahiteli: nasihat indra, bukan syukur kepada Tuhan."
+Q08,KL-0177,1,manual-anggota,Mengarungi Keberkahan Tuhan: syukur ke hadirat Illahi.
+Q08,KL-0194,0,manual-anggota,Awas Jatuh Cinta: lagu cinta.
+Q08,KL-0239,1,manual-anggota,"Buah Hati: syukur atas anugerah anak, doa terjawab Tuhan."
+Q08,KL-0240,0,manual-anggota,"Laskar Pelangi: motivasi mimpi, bukan syukur Tuhan."
+Q08,KL-0268,1,manual-anggota,Kepadamu Aku Pasrah: pasrah/syukur kepada Tuhan.
+Q08,KL-0355,0,manual-anggota,"Hari Ini: bersyukuri luka, ada unsur syukur tapi bukan fokus syukur kepada Tuhan."
+Q08,KL-0398,1,manual-anggota,"Terima Kasih Dariku: bersyukur atas kehadiran, ada nuansa syukur; borderline."
+Q08,KL-0445,0,manual-anggota,Kisah Cintaku: patah hati.
+Q08,KL-0456,1,manual-anggota,Segala Puji Syukur: eksplisit puji syukur kepada Allah/Tuhan.
+Q08,KL-0459,1,manual-anggota,"Status Hamba: religius, pengakuan hamba kepada Allah."
+Q08,KL-0464,0,manual-anggota,"Aku dan Kamu: tentang perselingkuhan/dosa cinta, bukan syukur."
+Q08,KL-0561,1,manual-anggota,Senyumlah: mengajak bersyukur/percaya Tuhan di tengah masalah.
+Q08,KL-0624,0,manual-anggota,Seruling Malam: bukan syukur Tuhan.
+Q08,KL-0698,0,manual-anggota,"Ali: kritik kekuasaan, bukan syukur Tuhan."
+Q08,KL-0716,0,manual-anggota,"Kupu-Kupu Hitam Putih: observasi alam, bukan syukur kepada Tuhan."
+Q09,KL-0063,0,manual-anggota,"Sampai Mati: perjalanan cinta, bukan masa kecil."
+Q09,KL-0084,0,manual-anggota,"Ayat-Ayat Cinta 2: cinta/rindu, bukan masa kecil."
+Q09,KL-0088,0,manual-anggota,"Cemburu Mantanmu: cemburu, bukan masa kecil."
+Q09,KL-0130,0,manual-anggota,"Dalam Kenangan: kenangan cinta, bukan masa kecil."
+Q09,KL-0174,0,manual-anggota,"Menarilah dengan Jiwamu: rutinitas dewasa, bukan masa kecil."
+Q09,KL-0246,0,manual-anggota,"Satu Kali: refleksi hidup muda, bukan masa kecil spesifik."
+Q09,KL-0255,0,manual-anggota,"Sederhanamu Istimewa: petualangan/cinta, bukan masa kecil."
+Q09,KL-0313,0,manual-anggota,"Lilin Lilin Kecil: lagu reflektif, bukan kenangan masa kecil."
+Q09,KL-0341,1,manual-anggota,"Putar Waktu: melihat diri tak kecil lagi, nostalgia tumbuh dewasa/masa kecil."
+Q09,KL-0411,0,manual-anggota,"Harapan Tak Boleh Mati: perjuangan hidup, bukan kenangan masa kecil."
+Q09,KL-0433,0,manual-anggota,"Merangkai Kenangan: kenangan umum, bukan masa kecil."
+Q09,KL-0654,0,manual-anggota,"Pada Suatu Hari: kenangan, bukan spesifik masa kecil."
+Q09,KL-0692,0,manual-anggota,"Masa Sepi: kenangan mantan, bukan masa kecil."
+Q10,KL-0011,0,manual-anggota,"Semalam bermimpi tentang kekasih, bukan cita-cita."
+Q10,KL-0073,0,manual-anggota,"Tulang Punggung: kerja keras keluarga, bukan mimpi/cita-cita utama."
+Q10,KL-0083,0,manual-anggota,Serasa X Juwita: cinta romantis.
+Q10,KL-0204,1,manual-anggota,"Bermimpi: eksplisit tentang angan-angan, harapan, mimpi."
+Q10,KL-0207,0,manual-anggota,"Tolong Bilang Ini Mimpi: mimpi buruk, bukan cita-cita."
+Q10,KL-0221,1,manual-anggota,Selamat Jalan Kekasih: kejar cita-cita eksplisit disebut.
+Q10,KL-0254,1,manual-anggota,"Masih Ada Waktunya: harapan menjadi berguna, cita-cita diri."
+Q10,KL-0354,1,manual-anggota,Salam pada Rindu: ada hasrat harap asa cita disebut di awal.
+Q10,KL-0381,0,manual-anggota,"Remedi: merelakan cinta, bukan mimpi/cita-cita."
+Q10,KL-0513,1,manual-anggota,Jalani Mimpi: eksplisit jalani mimpi/motivasi.
+Q10,KL-0559,1,manual-anggota,Kelana: perjalanan mencari makna/mimpi hidup; relevan dengan harapan.
+Q10,KL-0706,0,manual-anggota,"Sakura Dalam Pelukan: cinta, bukan mimpi/cita-cita."
+Q10,KL-0708,0,manual-anggota,"Bahtera Cinta: cinta, bukan mimpi/cita-cita."
+Q11,KL-0023,0,manual-anggota,Tulang dan Nadi: cinta romantis.
+Q11,KL-0124,1,manual-anggota,Apa Kabar Ayah: kesepian/kehilangan setelah ayah pergi.
+Q11,KL-0143,0,manual-anggota,"Baik dan Burukmu: refleksi hidup, bukan kesepian."
+Q11,KL-0148,0,manual-anggota,"Selimut Tetangga: tentang gosip/pasangan LDR, bukan kesepian utama."
+Q11,KL-0173,1,manual-anggota,2025 Masih Asik Sendiri: kesendirian eksplisit.
+Q11,KL-0180,1,manual-anggota,Terdiam Sepi: sepi setelah ditinggal.
+Q11,KL-0195,0,manual-anggota,"Di Atas Awan: semangat/persahabatan, bukan kesepian."
+Q11,KL-0258,1,manual-anggota,Kesepian: eksplisit kesepian.
+Q11,KL-0290,1,manual-anggota,"Menemaniku: sepi, butuh teman; kesepian."
+Q11,KL-0334,0,manual-anggota,"Aku dan Bintang: bermimpi/harapan, bukan kesepian."
+Q11,KL-0359,0,manual-anggota,"Qur'an dan Koran: kritik sosial/religius, bukan kesepian."
+Q11,KL-0401,1,manual-anggota,"Gelap 'kan Sirna: sendiri bermimpi, kesedihan/kesepian."
+Q11,KL-0407,0,manual-anggota,"Ku Puja Puja: patah hati/cemburu, bukan fokus kesepian sendiri."
+Q11,KL-0410,1,manual-anggota,"Kosong: merasa sepi dalam keramaian, kesepian."
+Q11,KL-0411,0,manual-anggota,"Harapan Tak Boleh Mati: perjuangan, bukan kesepian pribadi."
+Q11,KL-0432,1,manual-anggota,Bersimpuh: sendiri/sepi dijalani.
+Q11,KL-0577,0,manual-anggota,"Sebening Embun: menemukan cinta, keluar dari sepi - kebalikan."
+Q11,KL-0602,1,manual-anggota,"Biar Ku Sendiri: sendiri, kesepian setelah dikhianati."
+Q11,KL-0612,0,manual-anggota,"Argumentasi Dimensi: reflektif/abstrak, bukan fokus kesepian."
+Q11,KL-0621,1,manual-anggota,"Hati Tak Bertuan: ditinggal, tenggelam dalam sepi."
+Q11,KL-0692,1,manual-anggota,"Masa Sepi: sepi/kenangan, kesepian."
+Q12,KL-0063,0,manual-anggota,"Sampai Mati: komitmen bertahan, kebalikan."
+Q12,KL-0066,0,manual-anggota,Kita & Doa: hubungan berjuang bersama.
+Q12,KL-0067,1,manual-anggota,Tak Setara: hubungan berakhir/tidak bisa bersama.
+Q12,KL-0068,0,manual-anggota,"Sampai Menutup Mata: cinta sampai mati, kebalikan."
+Q12,KL-0072,0,manual-anggota,"Bergema Sampai Selamanya: persahabatan/cinta abadi, bukan tak sampai."
+Q12,KL-0141,0,manual-anggota,"16/01: tentang cinta umum, tidak jelas tak sampai."
+Q12,KL-0162,0,manual-anggota,"Sampaikan Rindu: rindu, bukan jelas cinta tak sampai/berakhir."
+Q12,KL-0243,1,manual-anggota,Tak Ada yang Abadi: cinta hilang/berakhir.
+Q12,KL-0276,1,manual-anggota,Kita Tidak Sedang Bercinta Lagi: hubungan berakhir.
+Q12,KL-0299,1,manual-anggota,Menyenangkan Mengenalmu: hubungan tidak jadi/harapannya tak tercapai.
+Q12,KL-0326,0,manual-anggota,"Tak Sempurna: cinta ada pasang surut, bukan berakhir/tak sampai."
+Q12,KL-0355,0,manual-anggota,"Hari Ini: luka/emosi, bukan jelas cinta tak sampai."
+Q12,KL-0399,0,manual-anggota,"Keajaiban Cinta: menemukan cinta, bukan tak sampai."
+Q12,KL-0496,1,manual-anggota,"Tak Ikhlasno: ditinggal kekasih memilih orang lain, cinta berakhir."
+Q12,KL-0517,0,manual-anggota,"Sampai Tua Nanti: komitmen cinta, kebalikan."
+Q12,KL-0546,1,manual-anggota,Kasih Tak Sampai: eksplisit cinta tak sampai.
+Q12,KL-0584,0,manual-anggota,Ojo Nesu Nesu: lagu cinta bahagia.
+Q12,KL-0588,0,manual-anggota,"Cinta Dewa19: jatuh cinta, bukan tak sampai."
+Q12,KL-0609,1,manual-anggota,"Kita Kubur Sampai Mati: hubungan berakhir, cinta selesai."
+Q12,KL-0619,0,manual-anggota,"Mercusuar: mencari cinta/berhenti mengarungi, bukan jelas tak sampai."
+Q12,KL-0644,0,manual-anggota,Cinta Geisha: jatuh cinta.
+Q12,KL-0689,0,manual-anggota,"Jangan Rubah Takdirku: berjuang untuk cinta, bukan tak sampai."

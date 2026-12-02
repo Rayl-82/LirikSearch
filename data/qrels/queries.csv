@@ -1,0 +1,13 @@
+query_id,query,intent,groups
+Q01,cinta yang tulus,Lagu tentang cinta yang tulus/ikhlas.,"[[""cinta"", ""kasih"", ""sayang""], [""tulus"", ""ikhlas"", ""suci""]]"
+Q02,rindu kepada ibu,Lagu tentang kerinduan kepada ibu.,"[[""rindu"", ""kangen"", ""damba"", ""sayang"", ""cinta""], [""ibu"", ""mama"", ""emak"", ""bunda""]]"
+Q03,patah hati karena ditinggal kekasih,Lagu tentang patah hati akibat ditinggal pasangan.,"[[""patah"", ""putus"", ""pisah"", ""tinggal""], [""kekasih"", ""pacar"", ""cinta""]]"
+Q04,persahabatan sejati,Lagu tentang sahabat/persahabatan yang tulus.,"[[""sahabat"", ""kawan"", ""teman""], [""sejati"", ""tulus"", ""setia""]]"
+Q05,perjuangan hidup dan harapan,Lagu tentang perjuangan hidup dan harapan.,"[[""juang"", ""usaha"", ""bertahan"", ""bangkit""], [""hidup"", ""harap"", ""asa"", ""mimpi""]]"
+Q06,hujan di malam hari,Lagu yang memuat suasana hujan pada malam hari.,"[[""hujan"", ""gerimis""], [""malam"", ""larut""]]"
+Q07,tanah air Indonesia,"Lagu bertema tanah air, nasionalisme, atau Indonesia.","[[""indonesia"", ""merdeka"", ""pertiwi"", ""nusantara"", ""garuda"", ""pancasila""]]"
+Q08,syukur kepada Tuhan,Lagu tentang rasa syukur/pujian kepada Tuhan.,"[[""syukur"", ""puji"", ""terima"", ""kasih""], [""tuhan"", ""allah"", ""gusti""]]"
+Q09,kenangan masa kecil,Lagu tentang kenangan masa kecil.,"[[""kenang"", ""memori"", ""masa"", ""dulu""], [""kecil"", ""kanak"", ""anak""]]"
+Q10,mimpi dan cita-cita,"Lagu tentang mimpi, cita-cita, dan harapan.","[[""mimpi"", ""angan"", ""impian"", ""cita"", ""harap"", ""asa""]]"
+Q11,kesepian dan sendiri,"Lagu tentang kesepian, kesendirian, atau kehilangan.","[[""sepi"", ""sunyi"", ""sendiri""]]"
+Q12,cinta tak sampai,Lagu tentang cinta yang tidak tercapai/berakhir.,"[[""cinta"", ""kasih"", ""sayang""], [""sampai"", ""putus"", ""pisah"", ""tinggal"", ""akhir"", ""takdir""]]"

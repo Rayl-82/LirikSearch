@@ -1,0 +1,37 @@
+query_id,query,config,config_label,num_relevant,P@10,R@10,F1@10,AP@10
+Q01,cinta yang tulus,bm25_custom,BM25 — custom preprocessing,11,0.7,0.6363636363636364,0.6666666666666666,0.5265151515151515
+Q01,cinta yang tulus,lm_custom,LM Dirichlet — custom preprocessing,11,0.8,0.7272727272727273,0.761904761904762,0.6594877344877343
+Q01,cinta yang tulus,bm25_baseline,BM25 — baseline StandardAnalyzer,11,0.4,0.36363636363636365,0.380952380952381,0.21255411255411252
+Q02,rindu kepada ibu,bm25_custom,BM25 — custom preprocessing,5,0.4,0.8,0.5333333333333333,0.6
+Q02,rindu kepada ibu,lm_custom,LM Dirichlet — custom preprocessing,5,0.4,0.8,0.5333333333333333,0.5333333333333333
+Q02,rindu kepada ibu,bm25_baseline,BM25 — baseline StandardAnalyzer,5,0.4,0.8,0.5333333333333333,0.5
+Q03,patah hati karena ditinggal kekasih,bm25_custom,BM25 — custom preprocessing,9,0.4,0.4444444444444444,0.4210526315789474,0.14563492063492064
+Q03,patah hati karena ditinggal kekasih,lm_custom,LM Dirichlet — custom preprocessing,9,0.3,0.3333333333333333,0.3157894736842105,0.1402116402116402
+Q03,patah hati karena ditinggal kekasih,bm25_baseline,BM25 — baseline StandardAnalyzer,9,0.3,0.3333333333333333,0.3157894736842105,0.10119047619047619
+Q04,persahabatan sejati,bm25_custom,BM25 — custom preprocessing,4,0.3,0.75,0.4285714285714285,0.6875
+Q04,persahabatan sejati,lm_custom,LM Dirichlet — custom preprocessing,4,0.3,0.75,0.4285714285714285,0.6041666666666666
+Q04,persahabatan sejati,bm25_baseline,BM25 — baseline StandardAnalyzer,4,0.2,0.5,0.28571428571428575,0.375
+Q05,perjuangan hidup dan harapan,bm25_custom,BM25 — custom preprocessing,13,0.6,0.46153846153846156,0.5217391304347826,0.41391941391941395
+Q05,perjuangan hidup dan harapan,lm_custom,LM Dirichlet — custom preprocessing,13,0.4,0.3076923076923077,0.34782608695652173,0.2054945054945055
+Q05,perjuangan hidup dan harapan,bm25_baseline,BM25 — baseline StandardAnalyzer,13,0.9,0.6923076923076923,0.7826086956521738,0.5823870573870574
+Q06,hujan di malam hari,bm25_custom,BM25 — custom preprocessing,5,0.4,0.8,0.5333333333333333,0.2454761904761905
+Q06,hujan di malam hari,lm_custom,LM Dirichlet — custom preprocessing,5,0.4,0.8,0.5333333333333333,0.42222222222222217
+Q06,hujan di malam hari,bm25_baseline,BM25 — baseline StandardAnalyzer,5,0.4,0.8,0.5333333333333333,0.3105555555555556
+Q07,tanah air Indonesia,bm25_custom,BM25 — custom preprocessing,5,0.5,1.0,0.6666666666666666,0.7644444444444444
+Q07,tanah air Indonesia,lm_custom,LM Dirichlet — custom preprocessing,5,0.5,1.0,0.6666666666666666,0.8111111111111111
+Q07,tanah air Indonesia,bm25_baseline,BM25 — baseline StandardAnalyzer,5,0.3,0.6,0.4,0.42000000000000004
+Q08,syukur kepada Tuhan,bm25_custom,BM25 — custom preprocessing,8,0.4,0.5,0.4444444444444445,0.3875
+Q08,syukur kepada Tuhan,lm_custom,LM Dirichlet — custom preprocessing,8,0.4,0.5,0.4444444444444445,0.2583333333333333
+Q08,syukur kepada Tuhan,bm25_baseline,BM25 — baseline StandardAnalyzer,8,0.5,0.625,0.5555555555555556,0.47152777777777777
+Q09,kenangan masa kecil,bm25_custom,BM25 — custom preprocessing,1,0.1,1.0,0.18181818181818182,0.2
+Q09,kenangan masa kecil,lm_custom,LM Dirichlet — custom preprocessing,1,0.1,1.0,0.18181818181818182,1.0
+Q09,kenangan masa kecil,bm25_baseline,BM25 — baseline StandardAnalyzer,1,0.1,1.0,0.18181818181818182,0.16666666666666666
+Q10,mimpi dan cita-cita,bm25_custom,BM25 — custom preprocessing,6,0.4,0.6666666666666666,0.5,0.37916666666666665
+Q10,mimpi dan cita-cita,lm_custom,LM Dirichlet — custom preprocessing,6,0.4,0.6666666666666666,0.5,0.3434523809523809
+Q10,mimpi dan cita-cita,bm25_baseline,BM25 — baseline StandardAnalyzer,6,0.4,0.6666666666666666,0.5,0.38809523809523805
+Q11,kesepian dan sendiri,bm25_custom,BM25 — custom preprocessing,11,0.9,0.8181818181818182,0.8571428571428572,0.8181818181818182
+Q11,kesepian dan sendiri,lm_custom,LM Dirichlet — custom preprocessing,11,0.7,0.6363636363636364,0.6666666666666666,0.5265512265512265
+Q11,kesepian dan sendiri,bm25_baseline,BM25 — baseline StandardAnalyzer,11,0.3,0.2727272727272727,0.28571428571428564,0.2727272727272727
+Q12,cinta tak sampai,bm25_custom,BM25 — custom preprocessing,7,0.5,0.7142857142857143,0.588235294117647,0.47420634920634924
+Q12,cinta tak sampai,lm_custom,LM Dirichlet — custom preprocessing,7,0.1,0.14285714285714285,0.11764705882352941,0.014285714285714287
+Q12,cinta tak sampai,bm25_baseline,BM25 — baseline StandardAnalyzer,7,0.3,0.42857142857142855,0.3529411764705882,0.22142857142857145
