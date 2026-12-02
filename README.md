@@ -5,7 +5,7 @@ Project UAS Praktikum Penelusuran Informasi, kategori **Lirik Lagu Indonesia**.
 ## Anggota Kelompok
 
 | Nama | NIM | 
-|---|---|---|
+|---|---|
 | Rahiqul Munadhil | 2408107010049 | 
 | Niswatul 'Azimah | 2408107010003 | 
 | M. Nuril Alam | 2408107010081 |
