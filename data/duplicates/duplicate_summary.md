@@ -12,13 +12,12 @@
 
 | Tahap | Jumlah |
 |---|---:|
-| Dokumen crawl mentah | 720 |
-| Lolos filter bahasa Indonesia | 662 |
+| Dokumen crawl mentah | 943 |
 | Duplikat exact (SHA-256) | 0 |
 | Pasangan near-duplicate >= 0.95 | 7 |
 | Pasangan similarity 0.85–0.95 (review) | 8 |
 | Dokumen duplikat dihapus | 7 |
-| **Dokumen unik final** | **655** |
+| **Dokumen unik final** | **656** |
 | Duplicate rate | 1.1% |
 
 ## Contoh pasangan duplikat
